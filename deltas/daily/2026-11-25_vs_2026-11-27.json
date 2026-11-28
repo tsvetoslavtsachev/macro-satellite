@@ -130,56 +130,69 @@
     "date_b": "2026-11-27",
     "events": {
       "entered_stable_winner_1m": [
-        "KEY",
-        "STLD"
+        "ETR",
+        "STLD",
+        "VRT"
       ],
       "exited_stable_winner_1m": [
-        "AIZ",
+        "CASY",
         "GEV",
+        "JBHT",
+        "TGT",
         "TRV"
       ],
       "entered_stable_winner_3m": [
         "ADM",
         "MAR",
+        "NEM",
         "NTRS"
       ],
       "exited_stable_winner_3m": [
         "AEP",
         "ETR",
-        "EVRG"
+        "EVRG",
+        "KEY"
       ],
       "entered_quality_dip_1m": [
-        "AIZ",
+        "CASY",
         "GEV",
+        "JBHT",
+        "TGT",
         "TRV"
       ],
       "exited_quality_dip_1m": [
         "CAH",
+        "ETR",
         "INCY",
-        "KEY",
-        "STLD"
+        "STLD",
+        "VRT"
       ],
       "entered_quality_dip_3m": [
         "AEP",
         "ETR",
-        "EVRG"
+        "EVRG",
+        "KEY"
       ],
       "exited_quality_dip_3m": [
         "ADM",
         "CAH",
         "INCY",
         "MAR",
+        "NEM",
         "NTRS"
       ],
       "entered_faded_bounce_1m": [
-        "EQT"
+        "BR",
+        "EQT",
+        "MLM"
       ],
       "exited_faded_bounce_1m": [
         "DPZ",
+        "HRL",
         "LEN",
+        "PEG",
         "PNR",
-        "STE",
-        "VICI"
+        "STE"
       ],
       "entered_faded_bounce_3m": [
         "COIN",
@@ -292,5 +305,5 @@
     "gms_delta": null,
     "found_both": false
   },
-  "generated_at": "2026-11-28T15:08:29.309790+00:00"
+  "generated_at": "2026-11-28T22:29:54.932376+00:00"
 }
