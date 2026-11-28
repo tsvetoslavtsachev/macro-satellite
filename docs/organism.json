@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T13:32:57+00:00",
+  "generated_at": "2026-11-28T15:11:43+00:00",
   "week": "2026-W48",
   "organism_health": {
-    "checked_at": "2026-11-27",
+    "checked_at": "2026-11-28",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -11,68 +11,68 @@
     "sources": {
       "etf_prices": {
         "status": "live",
-        "as_of": "2026-11-25",
-        "days_stale": 2
+        "as_of": "2026-11-27",
+        "days_stale": 1
       },
       "sp500_rotation": {
         "status": "live",
-        "as_of": "2026-11-25",
-        "days_stale": 2
+        "as_of": "2026-11-27",
+        "days_stale": 1
       },
       "stoxx600_rotation": {
         "status": "live",
-        "as_of": "2026-11-26",
+        "as_of": "2026-11-27",
         "days_stale": 1
       },
       "cot_monitor": {
         "status": "live",
         "as_of": "2026-11-17",
-        "days_stale": 10
+        "days_stale": 11
       },
       "vrm": {
         "status": "live",
-        "as_of": "2026-11-20",
-        "days_stale": 7
+        "as_of": "2026-11-27",
+        "days_stale": 1
       },
       "sp500_momentum": {
         "status": "live",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "days_stale": 0
       },
       "stoxx600_momentum": {
         "status": "live",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "days_stale": 0
       },
       "stock_selection": {
         "status": "live",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "days_stale": 0
       },
       "us_macro_state": {
         "status": "live",
-        "as_of": "2026-11-23",
-        "days_stale": 4
+        "as_of": "2026-11-28",
+        "days_stale": 0
       },
       "eu_macro_state": {
         "status": "live",
-        "as_of": "2026-11-23",
-        "days_stale": 4
+        "as_of": "2026-11-28",
+        "days_stale": 0
       },
       "cn_macro_state": {
         "status": "live",
-        "as_of": "2026-11-26",
-        "days_stale": 1
+        "as_of": "2026-11-28",
+        "days_stale": 0
       },
       "jp_macro_state": {
         "status": "live",
-        "as_of": "2026-11-25",
-        "days_stale": 2
+        "as_of": "2026-11-28",
+        "days_stale": 0
       },
       "bg_macro_state": {
         "status": "live",
-        "as_of": "2026-11-23",
-        "days_stale": 4
+        "as_of": "2026-11-28",
+        "days_stale": 0
       }
     }
   },
@@ -85,50 +85,50 @@
     "gms": "0/8 LOW",
     "ks_active": false,
     "ks_status": "неактивен",
-    "ks_as_of": "2026-11-20",
+    "ks_as_of": "2026-11-27",
     "ks_stale": false,
-    "as_of": "2026-11-20"
+    "as_of": "2026-11-27"
   },
   "funding": {
     "available": true,
     "verdict": "Леко напрежение",
-    "composite": 1.2,
+    "composite": 2.0,
     "lamps": {
       "1": "green",
-      "2": "amber",
+      "2": "red",
       "3": "green",
-      "4": "null",
+      "4": "green",
       "5": "green"
     },
     "any_dead": false,
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-28"
   },
   "barometer": {
     "available": true,
-    "alarm_count": 2,
-    "base_count": 6,
-    "net": -4,
+    "alarm_count": 1,
+    "base_count": 7,
+    "net": -6,
     "has_confluence": true,
-    "direction": "alarm",
-    "as_of": "2026-11-25"
+    "direction": "base",
+    "as_of": "2026-11-27"
   },
   "macro": {
     "us": {
       "regime": "policy_dilemma",
       "label": "Policy dilemma",
-      "as_of": "2026-11-23",
+      "as_of": "2026-11-28",
       "divergences": 6
     },
     "eu": {
       "regime": "policy_dilemma",
       "label": "Policy dilemma",
-      "as_of": "2026-11-23",
+      "as_of": "2026-11-28",
       "divergences": 7
     },
     "cn": {
       "regime": "deteriorating",
       "label": "ВЛОШАВАЩ СЕ",
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-28",
       "divergences": 3
     }
   },
