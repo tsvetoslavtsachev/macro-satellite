@@ -76,6 +76,14 @@ _BRIDGES: dict[str, _Bridge] = {}
 _LOADED_REGION: str | None = None
 
 
+def _scored_lenses(api) -> list[str]:
+    """Оценените лещи на таблото: SCORED_LENSES (US от 26.11.2026: + external), иначе LENSES.
+
+    LENSES в US таблото остава четири (режимът); оценката на external е в SCORED_LENSES.
+    """
+    return list(getattr(api, "SCORED_LENSES", None) or api.LENSES)
+
+
 def _load_bridge(region: str = "US") -> _Bridge:
     """Инжектира dashboard-а на региона в sys.path, зарежда snapshot от cache (без мрежа).
 
@@ -103,7 +111,9 @@ def _load_bridge(region: str = "US") -> _Bridge:
     if region == "US":
         from catalog.series import SERIES_CATALOG          # noqa: E402
         from config import FRED_API_KEY                     # noqa: E402
-        from export_api import LENSES, build_macro_state    # noqa: E402
+        import export_api as _us_api                        # noqa: E402
+        build_macro_state = _us_api.build_macro_state
+        LENSES = _scored_lenses(_us_api)                    # + external (ПРОЦЕСМ4)
         from sources.fred_adapter import FredAdapter        # noqa: E402
         adapter = FredAdapter(api_key=FRED_API_KEY, base_dir=root)
         snapshot = adapter.get_snapshot(SERIES_CATALOG.keys())  # cache-only, без fetch
@@ -159,7 +169,7 @@ def reconstruct_scores_as_of(d: date, region: str = "US",
 
     Връща {lens: score за всеки lens в региона, 'as_of_date': date} или None ако
     snapshot-ът няма достатъчно данни преди d. Lens наборът = dashboard LENSES
-    (US: labor/growth/inflation/liquidity · EU: labor/growth/inflation/credit).
+    (US: labor/growth/inflation/liquidity/external · EU: + credit/external).
     """
     b = bridge or _load_bridge(region)
     cutoff = pd.Timestamp(d)

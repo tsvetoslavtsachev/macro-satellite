@@ -336,7 +336,8 @@ def _chart_macro_lenses(duck) -> str:
                         shared_yaxes=True)
     lens_colors = {"labor": "#1f77b4", "growth": "#2ca02c",
                    "inflation": "#d62728", "liquidity": "#9467bd",
-                   "credit": "#ff7f0e", "property": "#8c564b"}
+                   "credit": "#ff7f0e", "property": "#8c564b",
+                   "external": "#17becf"}
     cutoff = date.today() - timedelta(days=MEDIUM_WINDOW_DAYS)
     any_data = False
     for col_idx, region in enumerate(MACRO_REGIONS, start=1):

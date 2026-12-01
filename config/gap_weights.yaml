@@ -22,6 +22,7 @@ regions:
         # ⚠ Режим-зависимият inflation дебат СЕ РАЗТВАРЯ от U-формата: качване дефлация→2%
         #   вдига здравето (reflation, risk-on); 2%→6% го сваля (стагфлация, risk-off) — без ръчно flip.
         liquidity: {weight: 1.0, orient: +1}   # по-лесни условия (rates/spreads inverted на ниво серия) = risk-on
+        external:  {weight: 1.0, orient: +1}   # 5-та US леща (търг. салдо/износ/широк долар, polarity на ниво серия → по-високо=по-здрав external=risk-on). ПРОЦЕСМ4, реш. Ц. 01.12.2026 „да влезе в пълна сила“; теглото остава негово решение
     markets:
       trailing_weeks: 13    # baseline прозорец за ratio z-score (богата ETF история, 2021→)
       squash: tanh          # tanh(weighted_mean_z) → (-1,+1), за съизмеримост с икон. ос

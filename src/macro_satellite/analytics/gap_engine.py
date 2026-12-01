@@ -220,8 +220,9 @@ def economy_axis(duck, week: WeekWindow,
         return None
 
     table = f"{w.region.lower()}_macro_state"   # us/eu/cn_macro_state (validated region)
-    sel = ", ".join(f"{ln}_score" for ln in lens_names)
-    sql = (f"SELECT date, {sel} FROM {table} "
+    # SELECT *: леща без колона в нито един дял (напр. external преди първото
+    # събиране след ПРОЦЕСМ4) дава None → композитът я пропуска, вместо SQL грешка.
+    sql = (f"SELECT * FROM {table} "
            f"WHERE date <= ? ORDER BY date DESC LIMIT 1")
     df = duck.execute(sql, [week.week_end]).df()
     if df.empty:
