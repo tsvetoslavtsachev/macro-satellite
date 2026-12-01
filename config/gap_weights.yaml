@@ -26,6 +26,7 @@ regions:
     markets:
       trailing_weeks: 13    # baseline прозорец за ratio z-score (богата ETF история, 2021→)
       squash: tanh          # tanh(weighted_mean_z) → (-1,+1), за съизмеримост с икон. ос
+      price_basis: total_return   # ФИКСИРАНА конвенция, не флаг (единствената позволена стойност): z на съотношенията по цена С ДИВИДЕНТИТЕ ВЪТРЕ = сурово etf_prices + etf_dividends (gap_engine.MARKETS_PRICE_BASIS); etf_prices остава сурово. ПРОЦЕСМ4П2, реш. Ц. 01.12.2026 „Път Б, с дивиденти“
       pairs:
         - {name: cyclical_defensive, num: XLY, den: XLP, weight: 1.0, orient: +1}  # дискреционни/стейпъл
         - {name: credit_quality,     num: HYG, den: LQD, weight: 1.0, orient: +1}  # junk/investment-grade
@@ -48,6 +49,7 @@ regions:
     markets:
       trailing_weeks: 13
       squash: tanh
+      price_basis: total_return   # същата фиксирана конвенция като US (с дивидентите вътре)
       pairs:
         # ⚠ EU markets-кракът е ПО-ТЕСЕН от US: няма EU sector/breadth/credit ETF-и →
         #   географска цикличност (eurozone/Германия vs broad Europe) + глобален кредит.
@@ -78,6 +80,7 @@ regions:
     markets:
       trailing_weeks: 13
       squash: tanh
+      price_basis: total_return   # същата фиксирана конвенция като US (с дивидентите вътре)
       pairs:
         # ⚠ CN markets pairs (всички 2021-06→ в etf_prices, PR #3). Всеки изолира различно
         #   измерение на China risk appetite. HYG/LQD = глобален кредит anchor (и в US И в EU

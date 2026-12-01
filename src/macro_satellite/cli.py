@@ -113,7 +113,7 @@ def cmd_backfill_base(args) -> int:
     print(f"base-first ingest: requested={res.symbols_requested} "
           f"base={res.base_symbols} fetch={res.fetch_symbols} "
           f"rows_base={res.rows_written_base} rows_fetch={res.rows_written_fetch} "
-          f"errors={len(res.errors)}")
+          f"dividends={res.dividends_written} errors={len(res.errors)}")
     for e in res.errors:
         print(f"  ! {e}")
     # Strangler: a partial per-symbol fallback miss (a transient yfinance 404/rate-limit on one of
@@ -127,6 +127,27 @@ def cmd_backfill_base(args) -> int:
     if dead_channel:
         print("ERROR: no ETF prices ingested (base + fallback both empty, errors present) -- "
               "dead channel, failing loudly.")
+        return 1
+    return 0
+
+
+def cmd_backfill_dividends(args) -> int:
+    """Дивидентите на фондовете от двойките на ножицата от price-archive (ПРОЦЕСМ4П2).
+
+    Еднократното зареждане от 2021 и ръчно опресняване; дневно го прави ``backfill-base``.
+    Пише САМО etf_dividends + etf_dividend_coverage; etf_prices не се пипа."""
+    from datetime import date as _date
+
+    from .backfill.dividends import DEFAULT_SINCE, run_dividend_ingest
+    since = _date.fromisoformat(args.since) if args.since else DEFAULT_SINCE
+    syms = [s.strip() for s in args.symbols.split(",")] if args.symbols else None
+    res = run_dividend_ingest(symbols=syms, since=since)
+    print(f"dividends: requested={res.symbols_requested} covered={res.symbols_covered} "
+          f"dividends_written={res.dividends_written} coverage_written={res.coverage_written}")
+    for sym, (a, b) in sorted(res.coverage.items()):
+        print(f"  {sym:>5}: {a} .. {b}")
+    if res.missing:
+        print(f"ERROR: no archive series for {res.missing}")
         return 1
     return 0
 
@@ -529,6 +550,13 @@ def main(argv: list[str] | None = None) -> int:
                     help="прозорец на прочита (напр. 1mo за дневен CI; "
                          "default = etf_universe.yaml period, 5y)")
 
+    bdv = sub.add_parser("backfill-dividends",
+                         help="дивидентите на фондовете от двойките на ножицата от price-archive "
+                              "(etf_dividends + покритие; etf_prices остава сурово)")
+    bdv.add_argument("--since", default=None, help="ISO начало (default 2021-01-01)")
+    bdv.add_argument("--symbols", default=None,
+                     help="запетаи; default = фондовете от двойките в gap_weights.yaml")
+
     dlt = sub.add_parser("delta", help="Compute delta JSON between two dates")
     dlt.add_argument("--from", dest="from_", help="ISO date A")
     dlt.add_argument("--to", help="ISO date B")
@@ -612,6 +640,7 @@ def main(argv: list[str] | None = None) -> int:
         "collect": cmd_collect,
         "backfill": cmd_backfill,
         "backfill-base": cmd_backfill_base,
+        "backfill-dividends": cmd_backfill_dividends,
         "delta": cmd_delta,
         "verify": cmd_verify,
         "journal-backfill": cmd_journal_backfill,

@@ -376,8 +376,38 @@ MACRO_DIVERGENCES_SCHEMA = pa.schema([
     ("ingested_at", pa.timestamp("us", tz="UTC")),
 ])
 
+# Дивидентите на фондовете (ПРОЦЕСМ4П2, 01.12.2026). ОТДЕЛЕН набор: etf_prices остава
+# СУРОВ (мандат #32-B); тези два набора хранят само съставките, от които пазарният крак на
+# ножицата строи цена с дивидентите вътре (gap_engine.total_return_prices).
+#   etf_dividends: един ред на изплащане; date = ex-датата, dividend = сумата на дял
+#     (сплит-коригирана, както `close` в price-archive).
+#   etf_dividend_coverage: дневник на покритието, един ред на (символ, докъде е прочетен
+#     архивът). date = covered_through. Обещанието: ВСЯКО изплащане с ex-дата в
+#     [covered_from, covered_through] е в etf_dividends; липса на ред там значи „няма
+#     дивидент“, а липса на покритие значи „не е събирано“. Читателят взима реда с най-
+#     голяма date за символа.
+ETF_DIVIDENDS_SCHEMA = pa.schema([
+    ("date", pa.date32()),
+    ("symbol", pa.string()),
+    ("dividend", pa.float64()),
+    ("source", pa.string()),
+    ("ingested_at", pa.timestamp("us", tz="UTC")),
+])
+
+ETF_DIVIDEND_COVERAGE_SCHEMA = pa.schema([
+    ("date", pa.date32()),                # covered_through
+    ("symbol", pa.string()),
+    ("covered_from", pa.date32()),
+    ("n_bars", pa.int64()),               # прочетени дневни записи в [covered_from, date]
+    ("n_dividends", pa.int64()),          # изплащания в същия интервал
+    ("source", pa.string()),
+    ("ingested_at", pa.timestamp("us", tz="UTC")),
+])
+
 SCHEMA_REGISTRY: dict[str, pa.Schema] = {
     "etf_prices": ETF_PRICES_SCHEMA,
+    "etf_dividends": ETF_DIVIDENDS_SCHEMA,
+    "etf_dividend_coverage": ETF_DIVIDEND_COVERAGE_SCHEMA,
     "rotation_us": ROTATION_SCHEMA,
     "rotation_eu": ROTATION_SCHEMA,
     "cot_positioning": COT_POSITIONING_SCHEMA,
