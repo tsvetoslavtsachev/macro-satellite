@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T14:53:56+00:00",
+  "generated_at": "2026-12-01T22:14:24+00:00",
   "week": {
     "label": "2026-W49",
     "start": "2026-11-30",
@@ -25,7 +25,8 @@
         "labor": 44.2,
         "growth": 49.7,
         "inflation": 38.5,
-        "liquidity": 33.4
+        "liquidity": 33.4,
+        "external": 16.9
       },
       "cross_lens_divergences_count": 6
     },
@@ -44,23 +45,23 @@
       "cross_lens_divergences_count": 7
     },
     "cn_macro": {
-      "as_of": "2026-11-28T00:00:00",
+      "as_of": "2026-12-01T00:00:00",
       "regime_key": "deteriorating",
       "regime_label_bg": "ВЛОШАВАЩ СЕ",
       "primary_driver": null,
       "lens_scores": {
-        "growth": 31.8,
+        "growth": 32.2,
         "inflation": 46.6,
         "labor": 51.6,
-        "credit": 48.3,
-        "property": 17.5
+        "credit": 40.9,
+        "property": 19.5
       },
       "cross_lens_divergences_count": 3,
-      "composite_score": 42.4
+      "composite_score": 38.9
     }
   },
   "data_health": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-01",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -68,32 +69,32 @@
     "sources": {
       "etf_prices": {
         "table": "etf_prices",
-        "as_of": "2026-11-27",
-        "days_stale": 3,
+        "as_of": "2026-11-30",
+        "days_stale": 1,
         "stale_tolerable_days": 3,
-        "rows": 65391,
+        "rows": 65438,
         "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-11-27",
-        "days_stale": 3,
+        "as_of": "2026-11-30",
+        "days_stale": 1,
         "stale_tolerable_days": 3,
-        "rows": 59751,
+        "rows": 60254,
         "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-11-27",
-        "days_stale": 3,
+        "as_of": "2026-12-01",
+        "days_stale": 0,
         "stale_tolerable_days": 14,
-        "rows": 70329,
+        "rows": 70920,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
         "as_of": "2026-11-17",
-        "days_stale": 13,
+        "days_stale": 14,
         "stale_tolerable_days": 17,
         "rows": 1064,
         "status": "live"
@@ -101,39 +102,39 @@
       "vrm": {
         "table": "vrm",
         "as_of": "2026-11-27",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 10,
         "rows": 23,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 101415,
+        "rows": 101917,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 125998,
+        "rows": 126598,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 105630,
+        "rows": 106133,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
         "as_of": "2026-11-28",
-        "days_stale": 2,
+        "days_stale": 3,
         "stale_tolerable_days": 7,
         "rows": 36,
         "status": "live"
@@ -141,33 +142,33 @@
       "eu_macro_state": {
         "table": "eu_macro_state",
         "as_of": "2026-11-28",
-        "days_stale": 2,
+        "days_stale": 3,
         "stale_tolerable_days": 7,
         "rows": 35,
         "status": "live"
       },
       "cn_macro_state": {
         "table": "cn_macro_state",
-        "as_of": "2026-11-28",
-        "days_stale": 2,
+        "as_of": "2026-12-01",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 46,
+        "rows": 47,
         "status": "live"
       },
       "jp_macro_state": {
         "table": "jp_macro_state",
-        "as_of": "2026-11-28",
-        "days_stale": 2,
+        "as_of": "2026-11-30",
+        "days_stale": 1,
         "stale_tolerable_days": 7,
-        "rows": 32,
+        "rows": 33,
         "status": "live"
       },
       "bg_macro_state": {
         "table": "bg_macro_state",
-        "as_of": "2026-11-28",
-        "days_stale": 2,
+        "as_of": "2026-11-30",
+        "days_stale": 1,
         "stale_tolerable_days": 7,
-        "rows": 24,
+        "rows": 25,
         "status": "live"
       }
     }
@@ -189,56 +190,56 @@
           "symbol": "USO",
           "target_direction": "up",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.21775639928123258,
           "matched": false,
           "price_a": 137.770004,
-          "price_b": 137.770004,
+          "price_b": 137.470001,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "DFEN",
           "target_direction": "down",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": 3.9761918770187643,
           "matched": false,
           "price_a": 47.029999,
-          "price_b": 47.029999,
+          "price_b": 48.900002,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "GLD",
           "target_direction": "down",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.6728469020247596,
           "matched": false,
           "price_a": 334.399994,
-          "price_b": 334.399994,
+          "price_b": 332.149994,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "URA",
           "target_direction": "down",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": 2.296880356530684,
           "matched": false,
           "price_a": 29.17,
-          "price_b": 29.17,
+          "price_b": 29.84,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "UUP",
           "target_direction": "up",
           "target_min_pct": 0.5,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": 0.3701245077430748,
           "matched": false,
           "price_a": 29.719999,
-          "price_b": 29.719999,
+          "price_b": 29.83,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         }
       ]
     },
@@ -248,7 +249,7 @@
       "description": "IWM (small caps) > SPY, XLF + XLY нагоре, dollar надолу, gold надолу. Reflationar narrative.",
       "end_date": "2026-12-06",
       "window_days": 7,
-      "n_matched": 0,
+      "n_matched": 1,
       "n_total": 4,
       "triggered": false,
       "conditions": [
@@ -256,45 +257,45 @@
           "symbol": "IWM",
           "target_direction": "up",
           "target_min_pct": 1.5,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.06939734605143633,
           "matched": false,
           "price_a": 273.790009,
-          "price_b": 273.790009,
+          "price_b": 273.600006,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "XLF",
           "target_direction": "up",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.5073495451364485,
           "matched": false,
           "price_a": 57.16,
-          "price_b": 57.16,
+          "price_b": 56.869999,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "XLY",
           "target_direction": "up",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": 0.26673334778084534,
           "matched": false,
           "price_a": 119.970001,
-          "price_b": 119.970001,
+          "price_b": 120.290001,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         },
         {
           "symbol": "GLD",
           "target_direction": "down",
           "target_min_pct": 0.5,
-          "actual_change_pct": 0.0,
-          "matched": false,
+          "actual_change_pct": -0.6728469020247596,
+          "matched": true,
           "price_a": 334.399994,
-          "price_b": 334.399994,
+          "price_b": 332.149994,
           "date_a": "2026-11-27",
-          "date_b": "2026-11-27"
+          "date_b": "2026-11-30"
         }
       ]
     }
@@ -371,7 +372,7 @@
         -0.628,
         -0.884,
         -0.298,
-        -0.108
+        -0.145
       ],
       [
         0.365,
@@ -387,7 +388,7 @@
         1.047,
         -1.69,
         0.468,
-        0.002
+        0.192
       ],
       [
         -0.892,
@@ -403,7 +404,7 @@
         2.118,
         -2.173,
         2.727,
-        0.22
+        0.61
       ],
       [
         0.259,
@@ -419,7 +420,7 @@
         0.316,
         -4.762,
         3.091,
-        0.6
+        1.027
       ],
       [
         -0.126,
@@ -435,7 +436,7 @@
         -1.428,
         -2.717,
         1.747,
-        0.422
+        0.229
       ],
       [
         0.084,
@@ -451,7 +452,7 @@
         -0.964,
         -3.086,
         2.015,
-        0.513
+        0.253
       ],
       [
         -0.185,
@@ -467,7 +468,7 @@
         -1.056,
         -2.345,
         2.901,
-        0.176
+        -0.009
       ],
       [
         -0.529,
@@ -483,7 +484,7 @@
         -2.115,
         1.738,
         -0.1,
-        0.076
+        0.242
       ],
       [
         -0.91,
@@ -499,7 +500,7 @@
         -2.62,
         2.332,
         0.1,
-        0.091
+        0.059
       ],
       [
         0.548,
@@ -531,7 +532,7 @@
         -0.281,
         -1.043,
         1.331,
-        0.573
+        0.597
       ],
       [
         -0.963,
@@ -547,7 +548,7 @@
         -1.965,
         1.271,
         0.503,
-        0.185
+        0.153
       ],
       [
         -0.633,
@@ -563,7 +564,7 @@
         1.762,
         0.054,
         -0.24,
-        -0.826
+        -0.083
       ],
       [
         1.029,
@@ -579,7 +580,7 @@
         -1.083,
         -1.779,
         0.431,
-        0.096
+        -0.117
       ],
       [
         -0.021,
@@ -595,7 +596,7 @@
         2.702,
         -6.189,
         2.44,
-        0.12
+        0.324
       ],
       [
         0.185,
@@ -611,7 +612,7 @@
         1.841,
         -3.852,
         2.196,
-        0.149
+        0.406
       ],
       [
         -0.036,
@@ -627,7 +628,7 @@
         1.461,
         -4.566,
         3.337,
-        0.172
+        0.15
       ],
       [
         -0.818,
@@ -643,7 +644,7 @@
         1.744,
         -4.179,
         2.018,
-        0.029
+        -0.148
       ],
       [
         0.266,
@@ -659,7 +660,7 @@
         1.259,
         -3.274,
         1.892,
-        0.188
+        0.39
       ],
       [
         -0.349,
@@ -675,7 +676,7 @@
         0.568,
         -3.022,
         1.342,
-        -0.21
+        -0.378
       ],
       [
         -0.883,
@@ -691,7 +692,7 @@
         1.077,
         -1.31,
         0.971,
-        -0.303
+        -1.042
       ],
       [
         0.544,
@@ -707,125 +708,125 @@
         0.951,
         -1.317,
         1.07,
-        -0.087
+        -0.252
       ]
     ]
   },
   "parallels_top3": [
     {
       "target_week": "2026-W49",
-      "match_week": "2024-W33",
-      "match_week_end": "2024-08-18",
-      "cosine_similarity": 0.9357,
+      "match_week": "2025-W44",
+      "match_week_end": "2025-11-02",
+      "cosine_similarity": 0.7098,
       "n_common_symbols": 10,
       "forward_returns_pct": {
         "GLD": {
-          "1m": 2.31,
-          "3m": 1.98,
-          "6m": 14.79
+          "1m": 5.19,
+          "3m": 20.87,
+          "6m": 14.96
         },
         "IWM": {
-          "1m": 3.2,
-          "3m": 7.47,
-          "6m": 6.29
+          "1m": -0.43,
+          "3m": 5.45,
+          "6m": 13.42
         },
         "SPY": {
-          "1m": 1.58,
-          "3m": 5.67,
-          "6m": 9.99
-        },
-        "TLT": {
-          "1m": 3.49,
-          "3m": -7.55,
-          "6m": -8.51
-        },
-        "USO": {
-          "1m": -6.03,
-          "3m": -8.61,
-          "6m": -0.66
-        },
-        "XLE": {
-          "1m": -3.02,
-          "3m": 4.71,
-          "6m": -0.44
-        }
-      }
-    },
-    {
-      "target_week": "2026-W49",
-      "match_week": "2025-W48",
-      "match_week_end": "2025-11-30",
-      "cosine_similarity": 0.9144,
-      "n_common_symbols": 10,
-      "forward_returns_pct": {
-        "GLD": {
-          "1m": 2.84,
-          "3m": 24.72,
-          "6m": 7.54
-        },
-        "IWM": {
-          "1m": -0.29,
-          "3m": 5.09,
-          "6m": 16.76
-        },
-        "SPY": {
-          "1m": 0.53,
-          "3m": 0.38,
-          "6m": 10.7
-        },
-        "TLT": {
-          "1m": -2.61,
-          "3m": 0.68,
-          "6m": -4.93
-        },
-        "USO": {
-          "1m": -1.87,
-          "3m": 15.31,
-          "6m": 81.64
-        },
-        "XLE": {
-          "1m": -0.59,
-          "3m": 23.65,
-          "6m": 24.47
-        }
-      }
-    },
-    {
-      "target_week": "2026-W49",
-      "match_week": "2025-W17",
-      "match_week_end": "2025-04-27",
-      "cosine_similarity": 0.9038,
-      "n_common_symbols": 10,
-      "forward_returns_pct": {
-        "GLD": {
           "1m": -0.08,
-          "3m": 0.88,
-          "6m": 23.89
-        },
-        "IWM": {
-          "1m": 7.0,
-          "3m": 15.59,
-          "6m": 28.49
-        },
-        "SPY": {
-          "1m": 7.36,
-          "3m": 15.7,
-          "6m": 22.99
+          "3m": 1.45,
+          "6m": 5.66
         },
         "TLT": {
-          "1m": -3.55,
-          "3m": -2.77,
-          "6m": 2.9
+          "1m": -1.64,
+          "3m": -3.5,
+          "6m": -5.18
         },
         "USO": {
-          "1m": -2.54,
-          "3m": 8.43,
-          "6m": 6.01
+          "1m": -3.25,
+          "3m": 9.59,
+          "6m": 96.8
         },
         "XLE": {
-          "1m": 0.38,
-          "3m": 5.72,
-          "6m": 6.89
+          "1m": 2.28,
+          "3m": 15.85,
+          "6m": 33.55
+        }
+      }
+    },
+    {
+      "target_week": "2026-W49",
+      "match_week": "2022-W04",
+      "match_week_end": "2022-01-30",
+      "cosine_similarity": 0.6871,
+      "n_common_symbols": 10,
+      "forward_returns_pct": {
+        "GLD": {
+          "1m": 8.69,
+          "3m": 5.87,
+          "6m": -1.8
+        },
+        "IWM": {
+          "1m": 2.17,
+          "3m": -5.28,
+          "6m": -4.1
+        },
+        "SPY": {
+          "1m": -2.71,
+          "3m": -6.78,
+          "6m": -6.78
+        },
+        "TLT": {
+          "1m": -1.28,
+          "3m": -16.54,
+          "6m": -17.96
+        },
+        "USO": {
+          "1m": 15.89,
+          "3m": 24.51,
+          "6m": 25.95
+        },
+        "XLE": {
+          "1m": 8.62,
+          "3m": 14.51,
+          "6m": 19.49
+        }
+      }
+    },
+    {
+      "target_week": "2026-W49",
+      "match_week": "2025-W20",
+      "match_week_end": "2025-05-18",
+      "cosine_similarity": 0.6632,
+      "n_common_symbols": 10,
+      "forward_returns_pct": {
+        "GLD": {
+          "1m": 6.02,
+          "3m": 4.48,
+          "6m": 27.77
+        },
+        "IWM": {
+          "1m": -0.62,
+          "3m": 8.23,
+          "6m": 13.17
+        },
+        "SPY": {
+          "1m": 0.56,
+          "3m": 8.29,
+          "6m": 13.08
+        },
+        "TLT": {
+          "1m": 0.23,
+          "3m": 0.12,
+          "6m": 2.98
+        },
+        "USO": {
+          "1m": 20.85,
+          "3m": 6.9,
+          "6m": 4.82
+        },
+        "XLE": {
+          "1m": 3.72,
+          "3m": 0.09,
+          "6m": 7.65
         }
       }
     }
@@ -1021,11 +1022,11 @@
         "label_bg": "Младежка безработица (16-24 г., %)",
         "lens": "labor",
         "peer_group": "unemployment",
-        "occurrences": 9,
+        "occurrences": 10,
         "mean_abs_z": 2.225,
         "max_abs_z": 2.225,
         "first_date": "2026-11-07T00:00:00",
-        "last_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-01T00:00:00",
         "new_extreme": true
       },
       {
@@ -1033,11 +1034,11 @@
         "label_bg": "1-годишен Loan Prime Rate (PBoC)",
         "lens": "credit",
         "peer_group": "rates",
-        "occurrences": 7,
+        "occurrences": 8,
         "mean_abs_z": 2.53,
         "max_abs_z": 2.533,
         "first_date": "2026-11-07T00:00:00",
-        "last_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-01T00:00:00",
         "new_extreme": true
       },
       {
@@ -1057,11 +1058,11 @@
         "label_bg": "БВП дефлатор (тримесечен, YoY %)",
         "lens": "inflation",
         "peer_group": "deflator_quarterly",
-        "occurrences": 2,
+        "occurrences": 3,
         "mean_abs_z": 2.154,
         "max_abs_z": 2.154,
         "first_date": "2026-11-26T00:00:00",
-        "last_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-01T00:00:00",
         "new_extreme": false
       },
       {
@@ -1069,11 +1070,11 @@
         "label_bg": "Инвестиции в имоти — натрупани от началото на годината (YoY %)",
         "lens": "property",
         "peer_group": "investment",
-        "occurrences": 2,
+        "occurrences": 3,
         "mean_abs_z": 2.069,
         "max_abs_z": 2.069,
         "first_date": "2026-11-26T00:00:00",
-        "last_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-01T00:00:00",
         "new_extreme": true
       }
     ]
