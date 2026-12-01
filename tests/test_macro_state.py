@@ -18,7 +18,8 @@ from macro_satellite.storage.schema import get_schema, schema_columns
 def test_macro_regions_includes_cn():
     assert "CN" in MACRO_REGIONS
     assert macro_lenses("CN") == ("growth", "inflation", "labor", "credit", "property")
-    assert MACRO_LENSES["US"] == ("labor", "growth", "inflation", "liquidity")
+    # US: core 4 + external (ПРОЦЕСМ4, реш. Ц. 01.12.2026 „да влезе в пълна сила“).
+    assert MACRO_LENSES["US"] == ("labor", "growth", "inflation", "liquidity", "external")
     # EU: 5 лещи — core 4 (labor/growth/inflation) + credit + external. external
     # влезе в X-пакет (Сесия-7 одит): преди се изпускаше (5→4) → икон-осът biased нагоре.
     assert MACRO_LENSES["EU"] == ("labor", "growth", "inflation", "credit", "external")
@@ -67,7 +68,8 @@ def test_parse_us_still_liquidity():
     """US параметризацията остава непроменена (liquidity, не credit)."""
     from macro_satellite.collectors.macro_state import parse_us
     assert "liquidity_score" in schema_columns("us_macro_state")
-    assert MACRO_LENSES["US"][-1] == "liquidity"
+    assert "liquidity" in MACRO_LENSES["US"]
+    assert "credit" not in MACRO_LENSES["US"]
 
 
 def test_parse_cn_basic(fixtures_dir):

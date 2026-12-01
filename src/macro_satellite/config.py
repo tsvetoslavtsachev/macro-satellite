@@ -17,7 +17,11 @@ from .paths import CONFIG_DIR
 MACRO_REGIONS: tuple[str, ...] = ("US", "EU", "CN")
 
 MACRO_LENSES: dict[str, tuple[str, ...]] = {
-    "US": ("labor", "growth", "inflation", "liquidity"),
+    # US: core 4 + 'external' (търг. салдо, износ, широкият долар). Таблото на САЩ я
+    # оценява от 26.11.2026 (ПРОЛЕТР4С1); влиза в сателита с ПРОЦЕСМ4, решение на Ц.
+    # от 01.12.2026: „да влезе в пълна сила“. Дните преди нея нямат колона → null →
+    # композитът я пропуска и дели на наличните (както при всяка липсваща леща).
+    "US": ("labor", "growth", "inflation", "liquidity", "external"),
     # EU: core 4 + 'credit' + 'external' — реалната EU таксономия (eu-macro-dashboard
     # macro_state.json излага labor/growth/inflation/credit/external, 5 лещи).
     # EU_MACRO_STATE_SCHEMA + parse_eu четат всичките 5 (деривирани оттук →

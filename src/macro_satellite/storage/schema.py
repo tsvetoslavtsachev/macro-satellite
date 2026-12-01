@@ -248,7 +248,9 @@ def _macro_state_schema(
     return pa.schema(fields)
 
 
-MACRO_STATE_SCHEMA = _macro_state_schema()  # US (core 4 + liquidity)
+# US: labor/growth/inflation/liquidity/external (5 лещи, external от ПРОЦЕСМ4) —
+# от config.MACRO_LENSES (single-source). Старите дялове нямат external_* → null.
+MACRO_STATE_SCHEMA = _macro_state_schema(macro_lenses("US"))
 # EU: labor/growth/inflation/credit/external (5 лещи) — таксономията се деривира
 # от config.MACRO_LENSES (single-source), НЕ от литерал тук. external влезе в
 # X-пакет (Сесия-7 одит): преди се изпускаше → икон-осът biased нагоре.
