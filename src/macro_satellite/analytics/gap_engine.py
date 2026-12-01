@@ -22,7 +22,9 @@ import statistics
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
+from typing import Literal
 
+import numpy as np
 import pandas as pd
 import yaml
 from pydantic import BaseModel
@@ -31,9 +33,22 @@ from ..config import macro_lenses
 from ..paths import CONFIG_DIR
 from .weekly_window import (
     WeekWindow,
-    last_close_on_or_before,
     trailing_weeks,
 )
+
+# ── Конвенцията на цените в пазарния крак (ЕДИНСТВЕНОТО място в кода) ────────────
+# ПРОЦЕСМ4П2, решение Ц. 01.12.2026 „Път Б, с дивиденти“: z-оценките на съотношенията се
+# смятат по цена С ДИВИДЕНТИТЕ ВЪТРЕ, построена тук от суровото затваряне (etf_prices.price)
+# плюс etf_dividends (total_return_prices). Хранилището etf_prices остава СУРОВО (мандат
+# #32-B) и всички други читатели на цените (седмична промяна, CHECK-Z, parallels, backtest,
+# delta, dashboard) продължават да четат суровото. Липсващо покритие на дивидентите -> шумна
+# DividendCoverageError, никога тихо връщане към суровата цена. Записано и в
+# config/gap_weights.yaml (markets.price_basis), заковано в tests/test_gap_price_basis.py.
+MARKETS_PRICE_BASIS = "total_return"
+
+
+class DividendCoverageError(RuntimeError):
+    """Дивидентите на фонд от двойка не са известни за датите, които пазарният крак ползва."""
 
 # ── Config модели ─────────────────────────────────────────────────────────────
 
@@ -60,6 +75,8 @@ class _PairWeight(BaseModel):
 class _MarketsWeights(BaseModel):
     trailing_weeks: int = 13
     squash: str = "tanh"
+    # Фиксирана конвенция, НЕ флаг: единствената позволена стойност е MARKETS_PRICE_BASIS.
+    price_basis: Literal["total_return"] = "total_return"
     pairs: list[_PairWeight]
 
 
@@ -128,33 +145,119 @@ def _to_date(value) -> date | None:
     return value
 
 
-def _ratio_on_or_before(duck, num: str, den: str,
-                        cutoff: date) -> tuple[date, float] | None:
-    """num/den ratio level от последните котировки ≤ cutoff за двата символа.
+def total_return_prices(raw: pd.Series, dividends: pd.Series | None) -> pd.Series:
+    """Цена с дивидентите вътре от сурово затваряне плюс дивиденти. Чиста функция.
 
-    Възрастта на ratio-то = по-старата от двете котировки (консервативно).
+    raw:       сурови затваряния (сплит-коригирани), индекс = дати.
+    dividends: сума на дял по ex-дата, индекс = дати.
+    Правилото (като yfinance Adj Close): всяка цена ПРЕДИ ex-датата e се умножава по
+    1 − D_e / (суровото затваряне в последния ден преди e). Цената на и след
+    последната ex-дата остава сурова. Дивидент без цена преди него се пропуска (той би
+    мащабирал само несъществуващи цени). Мащаб на цял символ не мени z-оценката на
+    съотношение, затова по-късен дивидент не мени стари z.
     """
-    a = last_close_on_or_before(duck, "etf_prices", "symbol", num, "price", cutoff)
-    b = last_close_on_or_before(duck, "etf_prices", "symbol", den, "price", cutoff)
-    if a is None or b is None or b[1] == 0:
+    out = raw.astype(float).copy()
+    if dividends is None or len(dividends) == 0 or len(raw) == 0:
+        return out
+    idx = pd.DatetimeIndex(pd.to_datetime(raw.index))
+    order = np.argsort(idx.values, kind="stable")
+    t = idx.values[order]
+    vals = raw.astype(float).values[order]
+    valid_t = t[~np.isnan(vals)]
+    valid_v = vals[~np.isnan(vals)]
+    mult = np.ones(len(t))
+    for ex, d in dividends.sort_index().items():
+        if d is None or pd.isna(d) or float(d) == 0.0:
+            continue
+        ex64 = np.datetime64(pd.Timestamp(ex), "ns")
+        j = np.searchsorted(valid_t, ex64, side="left") - 1     # последният ден преди ex
+        if j < 0:
+            continue
+        k = 1.0 - float(d) / float(valid_v[j])
+        mult[t < ex64] *= k
+    res = np.empty(len(t))
+    res[order] = vals * mult
+    out[:] = res
+    return out
+
+
+def _symbol_series(duck, symbol: str, cutoff: date) -> tuple[np.ndarray, np.ndarray]:
+    """(дати, цени с дивиденти) за символ, всички редове ≤ cutoff. Дивидентите ≤ cutoff
+    (по-късен дивидент мащабира целия прозорец еднакво и не мени z)."""
+    px = duck.execute(
+        "SELECT date, price FROM etf_prices WHERE symbol = ? AND date <= ? ORDER BY date",
+        [symbol, cutoff]).df()
+    if px.empty:
+        return np.array([], dtype="datetime64[ns]"), np.array([], dtype=float)
+    raw = pd.Series(px["price"].astype(float).values,
+                    index=pd.DatetimeIndex(pd.to_datetime(px["date"])))
+    dv = duck.execute(
+        "SELECT date, dividend FROM etf_dividends WHERE symbol = ? AND date <= ? ORDER BY date",
+        [symbol, cutoff]).df()
+    divs = (pd.Series(dv["dividend"].astype(float).values,
+                      index=pd.DatetimeIndex(pd.to_datetime(dv["date"])))
+            if not dv.empty else None)
+    tr = total_return_prices(raw, divs)
+    return raw.index.values, tr.values
+
+
+def _asof(series: tuple[np.ndarray, np.ndarray], cutoff: date) -> tuple[date, float] | None:
+    """Последното (date, price) ≤ cutoff; None при липса или NaN (като last_close_on_or_before)."""
+    t, v = series
+    i = int(np.searchsorted(t, np.datetime64(cutoff, "ns"), side="right")) - 1
+    if i < 0 or np.isnan(v[i]):
         return None
-    ratio_date = min(a[0], b[0])      # ratio-то е свежо колкото по-стария крак
-    return ratio_date, a[1] / b[1]
+    return pd.Timestamp(t[i]).date(), float(v[i])
+
+
+def _check_dividend_coverage(duck, symbol: str, need_from: date, need_through: date,
+                             week: WeekWindow) -> None:
+    """Шумно: покритието на дивидентите трябва да обхваща [need_from, need_through]."""
+    cov = duck.execute(
+        "SELECT date, covered_from FROM etf_dividend_coverage WHERE symbol = ? "
+        "ORDER BY date DESC LIMIT 1", [symbol]).df()
+    if cov.empty:
+        raise DividendCoverageError(
+            f"пазарният крак ({week.label}): дивидентите на {symbol} не са събирани "
+            f"(няма ред в etf_dividend_coverage); цената с дивиденти не може да се построи, "
+            f"а суровата не се ползва тихо. Пусни `backfill-dividends` или `backfill-base`.")
+    through = _to_date(cov.iloc[0]["date"])
+    cfrom = _to_date(cov.iloc[0]["covered_from"])
+    if through < need_through or cfrom > need_from:
+        raise DividendCoverageError(
+            f"пазарният крак ({week.label}): дивидентите на {symbol} са известни от {cfrom} "
+            f"до {through}, а цените, които седмицата ползва, са от {need_from} до "
+            f"{need_through}; суровата цена не се ползва тихо. Опресни дивидентите "
+            f"(`backfill-dividends` или `backfill-base`).")
 
 
 def _pair_ratio_z(duck, num: str, den: str, week: WeekWindow,
                   trailing_n: int) -> tuple[float, date] | None:
     """z-score на текущото ratio level спрямо trailing_n седмични ratio levels.
 
-    Връща (z, ratio_date) или None при недостатъчен baseline (<4 точки).
+    Цените са с дивидентите вътре (MARKETS_PRICE_BASIS). Връща (z, ratio_date) или None
+    при недостатъчен baseline (<4 точки). DividendCoverageError, ако дивидентите на някой
+    от двата фонда не покриват ползваните дати.
     """
-    cur = _ratio_on_or_before(duck, num, den, week.week_end)
+    ser = {s: _symbol_series(duck, s, week.week_end) for s in (num, den)}
+    used: dict[str, list[date]] = {num: [], den: []}
+
+    def ratio(cutoff: date) -> tuple[date, float] | None:
+        a = _asof(ser[num], cutoff)
+        b = _asof(ser[den], cutoff)
+        if a is None or b is None or b[1] == 0:
+            return None
+        used[num].append(a[0])
+        used[den].append(b[0])
+        return min(a[0], b[0]), a[1] / b[1]      # ratio-то е свежо колкото по-стария крак
+
+    cur = ratio(week.week_end)
     if cur is None:
         return None
     cur_date, cur_ratio = cur
     baseline: list[float] = []
     for w in trailing_weeks(week, trailing_n):
-        r = _ratio_on_or_before(duck, num, den, w.week_end)
+        r = ratio(w.week_end)
         if r is not None:
             baseline.append(r[1])
     if len(baseline) < 4:             # твърде малко за надеждно std
@@ -163,6 +266,8 @@ def _pair_ratio_z(duck, num: str, den: str, week: WeekWindow,
     std = statistics.pstdev(baseline)
     if std == 0 or math.isnan(std):
         return None
+    for s in (num, den):
+        _check_dividend_coverage(duck, s, min(used[s]), max(used[s]), week)
     return (cur_ratio - mean) / std, cur_date
 
 
@@ -269,6 +374,8 @@ def markets_axis(duck, week: WeekWindow,
     """Пазари-крак: ETF ratio z-scores → претеглена ориентирана средна → tanh.
 
     tanh(Σ wⱼ·orientⱼ·zⱼ / Σ wⱼ) ∈ (-1,+1). Тегла само върху изчислимите двойки.
+    Цените са с дивидентите вътре (MARKETS_PRICE_BASIS); вдига DividendCoverageError,
+    ако дивидентите на фонд от двойка не стигат до датата на цените.
     """
     w = weights or load_gap_weights()
     mk = w.markets

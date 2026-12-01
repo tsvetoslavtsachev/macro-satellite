@@ -20,6 +20,10 @@ window, degrade). SKIP-EXISTING is preserved (mirrors ``run_yf_backfill``): only
 the store are written, so historical bars stay frozen at their first-write close and no re-read
 drift is introduced.
 
+DIVIDENDS (ПРОЦЕСМ4П2, 01.12.2026): the same run also copies the archive's ``dividend`` field for
+the gap-pair funds into the SEPARATE ``etf_dividends`` + ``etf_dividend_coverage`` tables
+(``backfill/dividends.py``); ``etf_prices`` stays RAW. Only the gap markets leg reads them.
+
 PROVENANCE: ``data/price_source.json`` ({by_symbol: base|fetch, summary}) feeds
 ``scripts/assert_base_sourced.py`` -- RED if any archive-covered symbol silently fell back to
 yfinance while base sourcing was intended (the read PAT is set in CI). Mirror of A1 cot_source /
@@ -49,6 +53,7 @@ class BaseFirstResult:
     fetch_symbols: int = 0
     rows_written_base: int = 0
     rows_written_fetch: int = 0
+    dividends_written: int = 0
     errors: list[str] = field(default_factory=list)
 
 
@@ -114,6 +119,27 @@ def _raw_close_map(consumer, symbols, root) -> dict:
         log.warning("raw-close archive read unavailable -- keeping total-return close "
                     "(data-core rows will carry value_tr this run)", extra={"error": str(e)})
         return {}
+
+
+def _ingest_dividends(consumer, base_served, root, result: BaseFirstResult) -> None:
+    """Дивидентите на фондовете от двойките на ножицата -> etf_dividends + покритието
+    (ПРОЦЕСМ4П2). НЕ пипа etf_prices (остава сурово). Провал не спира цените, но е шумен:
+    отива в ``errors``, а пазарният крак пада с DividendCoverageError, щом покритието
+    изостане от цените."""
+    try:
+        from .dividends import ingest_from_archive, pair_symbols
+        served = {str(s).upper() for s in base_served}
+        wanted = [s for s in pair_symbols() if s in served]
+        if not wanted:
+            return
+        res = ingest_from_archive(_import_archive(), consumer, wanted, root)
+        result.dividends_written = res.dividends_written
+        if res.missing:
+            result.errors.append(f"dividends: no archive series for {res.missing}")
+    except Exception as e:  # noqa: BLE001 -- цените продължават; пазарният крак ще падне шумно
+        result.errors.append(f"dividends: {e}")
+        log.warning("dividend ingest failed -- etf_prices unaffected; markets_axis will raise "
+                    "once coverage lags", extra={"error": str(e)})
 
 
 def _price_source_path():
@@ -205,6 +231,7 @@ def run_price_ingest_base_first(period: str | None = None, root=None,
                             "etf_prices", bdf, key_cols=["symbol"])
                 source_map[s] = "base"
             result.base_symbols = len(base_served)
+            _ingest_dividends(consumer, base_served, root, result)
         except Exception as e:  # base read failed -> fall back for EVERYTHING, never crash
             result.errors.append(f"base read: {e}")
             base_served = []
