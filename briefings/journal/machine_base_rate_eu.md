@@ -2,72 +2,114 @@
 ════════════════════════════════════════════════════════════════════════
   MACHINE BASE RATE [EU] — gap-журнал (Тухла 2a/3б)
 ════════════════════════════════════════════════════════════════════════
-  Прозорец: 2021-06-20 → 2026-06-07 (260 седмици с изчислим gap от 264 генерирани)
-  σ_gap=0.7588  τ_open=0.7588  τ_close=0.3794
-  σ_economy=0.0221  σ_markets=0.4030
-  ЕПИЗОДИ: 22 (censored: 1) — броим епизоди, не записи
+  Прозорец: 2021-06-20 → 2026-12-06 (286 седмици с изчислим gap от 290 генерирани)
+  σ_gap=0.6879  τ_open=0.6879  τ_close=0.3439
+  σ_economy=0.0223  σ_markets=0.4257
+  ЕПИЗОДИ: 32 (censored: 1) — броим епизоди, не записи
 
   Епизоди (open → close, config, peak gap):
-    ep001_2021-W24         2021-06-20 → 2021-06-27 gap_neg  peak=-1.273 (1w)
-    ep002_2021-W26         2021-07-04 → 2021-09-19 gap_neg  peak=-1.249 (11w)
-    ep003_2021-W41         2021-10-17 → 2021-11-07 gap_neg  peak=-0.978 (3w)
-    ep004_2021-W47         2021-11-28 → 2022-01-09 gap_neg  peak=-1.139 (6w)
-    ep005_2022-W08         2022-02-27 → 2022-04-17 gap_neg  peak=-1.143 (7w)
-    ep006_2022-W21         2022-05-29 → 2022-06-26 gap_pos  peak=+1.036 (4w)
-    ep007_2022-W36         2022-09-11 → 2023-03-19 gap_pos  peak=+1.406 (27w)
-    ep008_2023-W13         2023-04-02 → 2023-04-23 gap_pos  peak=+1.061 (3w)
-    ep009_2023-W20         2023-05-21 → 2023-08-27 gap_pos  peak=+1.395 (14w)
-    ep010_2023-W45         2023-11-12 → 2023-12-17 gap_pos  peak=+1.149 (5w)
-    ep011_2024-W06         2024-02-11 → 2024-05-05 gap_pos  peak=+1.214 (12w)
-    ep012_2024-W24         2024-06-16 → 2024-06-30 gap_neg  peak=-0.759 (2w)
-    ep013_2024-W31         2024-08-04 → 2024-08-25 gap_neg  peak=-0.815 (3w)
-    ep014_2024-W38         2024-09-22 → 2025-03-02 gap_pos  peak=+1.133 (23w)
-    ep015_2025-W10         2025-03-09 → 2025-03-30 gap_pos  peak=+1.054 (3w)
-    ep016_2025-W15         2025-04-13 → 2025-06-15 gap_pos  peak=+1.022 (9w)
-    ep017_2025-W26         2025-06-29 → 2025-07-27 gap_pos  peak=+0.839 (4w)
-    ep018_2025-W31         2025-08-03 → 2025-08-10 gap_neg  peak=-0.811 (1w)
-    ep019_2025-W34         2025-08-24 → 2025-09-28 gap_neg  peak=-0.974 (5w)
-    ep020_2025-W50         2025-12-14 → 2025-12-21 gap_pos  peak=+0.776 (1w)
-    ep021_2026-W05         2026-02-01 → 2026-04-12 gap_neg  peak=-0.880 (10w)
-    ep022_2026-W18         2026-05-03 → ОТВОРЕН    gap_pos  peak=+1.055 (6w)
+    ep001_2021-W24         2021-06-20 → 2021-06-27 gap_neg  peak=-1.114 (1w)
+    ep002_2021-W26         2021-07-04 → 2021-09-19 gap_neg  peak=-1.076 (11w)
+    ep003_2021-W42         2021-10-24 → 2021-11-07 gap_neg  peak=-0.768 (2w)
+    ep004_2021-W47         2021-11-28 → 2022-01-09 gap_neg  peak=-0.935 (6w)
+    ep005_2022-W08         2022-02-27 → 2022-04-17 gap_neg  peak=-1.051 (7w)
+    ep006_2022-W21         2022-05-29 → 2022-06-26 gap_pos  peak=+1.059 (4w)
+    ep007_2022-W26         2022-07-03 → 2022-08-07 gap_neg  peak=-0.764 (5w)
+    ep008_2022-W34         2022-08-28 → 2022-09-04 gap_neg  peak=-0.739 (1w)
+    ep009_2022-W36         2022-09-11 → 2022-12-18 gap_pos  peak=+1.212 (14w)
+    ep010_2023-W01         2023-01-08 → 2023-03-19 gap_pos  peak=+1.017 (10w)
+    ep011_2023-W13         2023-04-02 → 2023-04-09 gap_pos  peak=+0.762 (1w)
+    ep012_2023-W24         2023-06-18 → 2023-08-27 gap_pos  peak=+1.180 (10w)
+    ep013_2023-W45         2023-11-12 → 2023-12-17 gap_pos  peak=+1.063 (5w)
+    ep014_2024-W06         2024-02-11 → 2024-05-05 gap_pos  peak=+1.145 (12w)
+    ep015_2024-W22         2024-06-02 → 2024-06-30 gap_neg  peak=-0.753 (4w)
+    ep016_2024-W31         2024-08-04 → 2024-08-25 gap_neg  peak=-0.807 (3w)
+    ep017_2024-W38         2024-09-22 → 2025-03-02 gap_pos  peak=+1.089 (23w)
+    ep018_2025-W10         2025-03-09 → 2025-03-30 gap_pos  peak=+0.992 (3w)
+    ep019_2025-W14         2025-04-06 → 2025-04-13 gap_neg  peak=-0.747 (1w)
+    ep020_2025-W15         2025-04-13 → 2025-06-15 gap_pos  peak=+0.963 (9w)
+    ep021_2025-W26         2025-06-29 → 2025-07-27 gap_pos  peak=+0.853 (4w)
+    ep022_2025-W31         2025-08-03 → 2025-08-10 gap_neg  peak=-0.757 (1w)
+    ep023_2025-W34         2025-08-24 → 2025-09-28 gap_neg  peak=-0.968 (5w)
+    ep024_2025-W41         2025-10-12 → 2025-11-02 gap_neg  peak=-0.761 (3w)
+    ep025_2025-W47         2025-11-23 → 2025-12-07 gap_neg  peak=-0.693 (2w)
+    ep026_2025-W50         2025-12-14 → 2025-12-21 gap_pos  peak=+0.780 (1w)
+    ep027_2026-W04         2026-01-25 → 2026-03-15 gap_neg  peak=-0.818 (7w)
+    ep028_2026-W17         2026-04-26 → 2026-06-14 gap_pos  peak=+1.073 (7w)
+    ep029_2026-W28         2026-07-12 → 2026-07-19 gap_pos  peak=+0.952 (1w)
+    ep030_2026-W32         2026-08-09 → 2026-10-11 gap_pos  peak=+0.977 (9w)
+    ep031_2026-W42         2026-10-18 → 2026-11-15 gap_neg  peak=-0.846 (4w)
+    ep032_2026-W47         2026-11-22 → ОТВОРЕН    gap_neg  peak=-0.797 (3w)
 
 ────────────────────────────────────────────────────────────────────────
   BASE RATE — ПЪЛЕН 2021→
 ────────────────────────────────────────────────────────────────────────
   config_key = gap_neg
-    Y= 4w: n_eps=10 resolved=10 unresolved=0  market_leads=5 (50%) · economy_leads=4 (40%) · meet=1 (10%)
-    Y= 8w: n_eps=10 resolved=10 unresolved=0  market_leads=3 (30%) · economy_leads=4 (40%) · meet=1 (10%) · widen=2 (20%)
-    Y=13w: n_eps=10 resolved=10 unresolved=0  market_leads=3 (30%) · economy_leads=2 (20%) · meet=3 (30%) · widen=2 (20%)
+    Y= 4w: n_eps=17 resolved=16 unresolved=1  market_leads=7 (44%) · economy_leads=3 (19%) · meet=3 (19%) · widen=3 (19%)
+    Y= 8w: n_eps=17 resolved=15 unresolved=2  market_leads=5 (33%) · economy_leads=5 (33%) · meet=1 (7%) · widen=4 (27%)
+    Y=13w: n_eps=17 resolved=15 unresolved=2  market_leads=5 (33%) · economy_leads=1 (7%) · meet=4 (27%) · widen=5 (33%)
   config_key = gap_pos
-    Y= 4w: n_eps=12 resolved=12 unresolved=0  market_leads=3 (25%) · meet=2 (17%) · widen=7 (58%)
-    Y= 8w: n_eps=12 resolved=11 unresolved=1  market_leads=3 (27%) · economy_leads=2 (18%) · widen=6 (55%)
-    Y=13w: n_eps=12 resolved=11 unresolved=1  market_leads=3 (27%) · economy_leads=2 (18%) · meet=1 (9%) · widen=5 (45%)
+    Y= 4w: n_eps=15 resolved=15 unresolved=0  market_leads=5 (33%) · economy_leads=1 (7%) · meet=1 (7%) · widen=8 (53%)
+    Y= 8w: n_eps=15 resolved=15 unresolved=0  market_leads=4 (27%) · economy_leads=2 (13%) · meet=3 (20%) · widen=6 (40%)
+    Y=13w: n_eps=15 resolved=15 unresolved=0  market_leads=6 (40%) · economy_leads=2 (13%) · meet=2 (13%) · widen=5 (33%)
 
 ────────────────────────────────────────────────────────────────────────
   BASE RATE — POST-REFLATION 2022→
 ────────────────────────────────────────────────────────────────────────
   config_key = gap_neg
-    Y= 4w: n_eps=6 resolved=6 unresolved=0  market_leads=4 (67%) · economy_leads=2 (33%)
-    Y= 8w: n_eps=6 resolved=6 unresolved=0  market_leads=2 (33%) · economy_leads=2 (33%) · meet=1 (17%) · widen=1 (17%)
-    Y=13w: n_eps=6 resolved=6 unresolved=0  market_leads=2 (33%) · economy_leads=2 (33%) · meet=1 (17%) · widen=1 (17%)
+    Y= 4w: n_eps=13 resolved=12 unresolved=1  market_leads=7 (58%) · economy_leads=1 (8%) · meet=1 (8%) · widen=3 (25%)
+    Y= 8w: n_eps=13 resolved=11 unresolved=2  market_leads=4 (36%) · economy_leads=3 (27%) · meet=1 (9%) · widen=3 (27%)
+    Y=13w: n_eps=13 resolved=11 unresolved=2  market_leads=4 (36%) · economy_leads=1 (9%) · meet=2 (18%) · widen=4 (36%)
   config_key = gap_pos
-    Y= 4w: n_eps=12 resolved=12 unresolved=0  market_leads=3 (25%) · meet=2 (17%) · widen=7 (58%)
-    Y= 8w: n_eps=12 resolved=11 unresolved=1  market_leads=3 (27%) · economy_leads=2 (18%) · widen=6 (55%)
-    Y=13w: n_eps=12 resolved=11 unresolved=1  market_leads=3 (27%) · economy_leads=2 (18%) · meet=1 (9%) · widen=5 (45%)
+    Y= 4w: n_eps=15 resolved=15 unresolved=0  market_leads=5 (33%) · economy_leads=1 (7%) · meet=1 (7%) · widen=8 (53%)
+    Y= 8w: n_eps=15 resolved=15 unresolved=0  market_leads=4 (27%) · economy_leads=2 (13%) · meet=3 (20%) · widen=6 (40%)
+    Y=13w: n_eps=15 resolved=15 unresolved=0  market_leads=6 (40%) · economy_leads=2 (13%) · meet=2 (13%) · widen=5 (33%)
 
 ────────────────────────────────────────────────────────────────────────
   RECONCILIATION (caveat #1 quantified): recon − table икон-axis на overlap
 ────────────────────────────────────────────────────────────────────────
-    2026-05-16 2026-W20: table=-0.4720 recon=-0.1130 Δ=+0.3590
-    2026-05-23 2026-W21: table=-0.3470 recon=-0.1135 Δ=+0.2335
-    2026-05-30 2026-W22: table=-0.2360 recon=-0.1145 Δ=+0.1215
+    2026-05-16 2026-W20: table=-0.4720 recon=-0.2324 Δ=+0.2396
+    2026-05-23 2026-W21: table=-0.3470 recon=-0.2328 Δ=+0.1142
+    2026-05-30 2026-W22: table=-0.2360 recon=-0.2332 Δ=+0.0028
+    2026-06-03 2026-W23: table=-0.1525 recon=-0.1456 Δ=+0.0069
+    2026-06-04 2026-W23: table=-0.1525 recon=-0.1456 Δ=+0.0069
+    2026-06-05 2026-W23: table=-0.1525 recon=-0.1456 Δ=+0.0069
+    2026-06-06 2026-W23: table=-0.1525 recon=-0.1456 Δ=+0.0069
+    2026-06-07 2026-W23: table=-0.1525 recon=-0.1456 Δ=+0.0069
+    2026-06-08 2026-W24: table=-0.1505 recon=-0.1476 Δ=+0.0029
+    2026-06-13 2026-W24: table=-0.1505 recon=-0.1476 Δ=+0.0029
+    2026-06-20 2026-W25: table=-0.1430 recon=-0.1460 Δ=-0.0030
+    2026-06-27 2026-W26: table=-0.1870 recon=-0.1476 Δ=+0.0394
+    2026-07-04 2026-W27: table=-0.2476 recon=-0.1376 Δ=+0.1100
+    2026-07-11 2026-W28: table=-0.2848 recon=-0.1408 Δ=+0.1440
+    2026-07-18 2026-W29: table=-0.2708 recon=-0.1376 Δ=+0.1332
+    2026-07-25 2026-W30: table=-0.2824 recon=-0.1376 Δ=+0.1448
+    2026-08-01 2026-W31: table=-0.2380 recon=-0.0848 Δ=+0.1532
+    2026-08-08 2026-W32: table=-0.2420 recon=-0.0820 Δ=+0.1600
+    2026-08-15 2026-W33: table=-0.2228 recon=-0.0840 Δ=+0.1388
+    2026-08-22 2026-W34: table=-0.2288 recon=-0.0864 Δ=+0.1424
+    2026-08-29 2026-W35: table=-0.2228 recon=-0.0864 Δ=+0.1364
+    2026-09-05 2026-W36: table=-0.1572 recon=-0.1220 Δ=+0.0352
+    2026-09-12 2026-W37: table=-0.1556 recon=-0.1248 Δ=+0.0308
+    2026-09-19 2026-W38: table=-0.1400 recon=-0.1252 Δ=+0.0148
+    2026-09-26 2026-W39: table=-0.1356 recon=-0.1192 Δ=+0.0164
+    2026-10-03 2026-W40: table=-0.1548 recon=-0.1316 Δ=+0.0232
+    2026-10-10 2026-W41: table=-0.0576 recon=-0.1280 Δ=-0.0704
+    2026-10-17 2026-W42: table=-0.0820 recon=-0.1260 Δ=-0.0440
+    2026-10-24 2026-W43: table=-0.0528 recon=-0.1320 Δ=-0.0792
+    2026-11-07 2026-W45: table=-0.0476 recon=-0.1368 Δ=-0.0892
+    2026-11-14 2026-W46: table=-0.0908 recon=-0.1364 Δ=-0.0456
+    2026-11-21 2026-W47: table=-0.1008 recon=-0.1440 Δ=-0.0432
+    2026-11-22 2026-W47: table=-0.1008 recon=-0.1440 Δ=-0.0432
+    2026-11-23 2026-W48: table=-0.0844 recon=-0.1504 Δ=-0.0660
+    2026-11-28 2026-W48: table=-0.0844 recon=-0.1504 Δ=-0.0660
 
 ────────────────────────────────────────────────────────────────────────
   VELOCITY ASYMMETRY (caveat #3): средно |ΔE| vs |ΔM| per хоризонт
 ────────────────────────────────────────────────────────────────────────
-    Y= 4w: mean|ΔE|=0.040  mean|ΔM|=0.483  M/E=12.1×  → market_leads ларгели механичен
-    Y= 8w: mean|ΔE|=0.051  mean|ΔM|=0.634  M/E=12.4×  → market_leads ларгели механичен
-    Y=13w: mean|ΔE|=0.056  mean|ΔM|=0.742  M/E=13.3×  → market_leads ларгели механичен
+    Y= 4w: mean|ΔE|=0.037  mean|ΔM|=0.535  M/E=14.4×  → market_leads ларгели механичен
+    Y= 8w: mean|ΔE|=0.053  mean|ΔM|=0.661  M/E=12.4×  → market_leads ларгели механичен
+    Y=13w: mean|ΔE|=0.073  mean|ΔM|=0.838  M/E=11.5×  → market_leads ларгели механичен
 
 ────────────────────────────────────────────────────────────────────────
   ⚠ REVISION/VINTAGE BIAS: backfill чете РЕВИЗИРАН fred_cache + trim по дата-на-наблюдение (вкл. непубликувани-към-X данни) → machine base rate е BEST-CASE (perfect-hindsight), НЕ real-time постижим. Human forward track record (2b) ще е по-реалистичен. Никога не го представяй като real-time edge.
