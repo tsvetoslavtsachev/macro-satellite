@@ -168,4 +168,9 @@ def read_machine_episodes(region: str = "US") -> pd.DataFrame:
     path = JOURNAL_DIR / _episodes_file(region)
     if not path.exists():
         return pd.DataFrame()
-    return pq.read_table(path).to_pandas()
+    df = pq.read_table(path).to_pandas()
+    if "gap_episode_id" in df.columns:
+        # Журнал, записан със стария брояч (epNNN_), се чете с новите номера.
+        from .episodes import canonical_episode_id
+        df["gap_episode_id"] = df["gap_episode_id"].map(canonical_episode_id)
+    return df

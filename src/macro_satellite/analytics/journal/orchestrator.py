@@ -16,6 +16,7 @@ import pandas as pd
 from ...paths import JOURNAL_DIR
 from ..weekly_window import iso_week_for
 from . import worksheet as ws
+from .episodes import canonical_episode_id
 from .human_store import (
     HumanJudgment,
     append_judgment,
@@ -145,6 +146,7 @@ def ingest(default_region: str = "US") -> IngestSummary:
     appended_ids: list = []
     skipped = 0
     for b in blocks:
+        b.gap_episode_id = canonical_episode_id(b.gap_episode_id)   # ръчно въведен стар номер
         as_of_row = _row_at_or_before(gap_series, judgment_date) if not gap_series.empty else None
         if as_of_row is None:
             raise ValueError(
