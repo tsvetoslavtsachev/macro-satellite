@@ -28,6 +28,7 @@ from pathlib import Path
 
 from ...paths import JOURNAL_DIR
 from ...utils.dates import utc_now
+from .episodes import canonical_episode_id
 from .attribution import HORIZONS
 
 JUDGMENTS_FILE = "human_judgments.jsonl"
@@ -141,6 +142,9 @@ def _from_json(d: dict, cls):
             v = date.fromisoformat(v)
         elif v is not None and k in _DATETIME_FIELDS:
             v = datetime.fromisoformat(v)
+        elif k == "gap_episode_id":
+            # Стар номер epNNN_<седмица> → ep_<седмица> при четене; файлът не се пипа.
+            v = canonical_episode_id(v)
         kwargs[k] = v
     return cls(**kwargs)
 
@@ -237,8 +241,12 @@ def append_judgment(j: HumanJudgment) -> bool:
     """Валидира (C3 raise) + append. Idempotent: ако judgment_id вече съществува → skip
     (връща False), не дублира (append-only integrity). Връща True ако е записана нова."""
     validate_judgment(j)
-    existing = {x.judgment_id for x in read_judgments()}
-    if j.judgment_id in existing:
+    prior = read_judgments()
+    existing = {x.judgment_id for x in prior}
+    # Същият епизод, ден и хоризонт под стар номер (hj_ep030_...) е същата присъда.
+    same_key = {(x.gap_episode_id, x.judgment_date, x.horizon_y_human) for x in prior}
+    key = (canonical_episode_id(j.gap_episode_id), j.judgment_date, j.horizon_y_human)
+    if j.judgment_id in existing or key in same_key:
         return False
     if j.ingested_at is None:
         j.ingested_at = utc_now()

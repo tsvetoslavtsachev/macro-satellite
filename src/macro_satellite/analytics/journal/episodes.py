@@ -17,6 +17,7 @@ Gap-епизод = контигуозен run от седмици, в който
 """
 from __future__ import annotations
 
+import re
 import statistics
 from dataclasses import dataclass
 from datetime import date
@@ -83,7 +84,6 @@ def detect_episodes(weeks: list, gaps: list[float | None],
     episodes: list[GapEpisode] = []
     n = len(gaps)
     i = 0
-    ep_counter = 0
     while i < n:
         g = gaps[i]
         if g is None or abs(g) < tau_open:
@@ -111,11 +111,10 @@ def detect_episodes(weeks: list, gaps: list[float | None],
             if abs(gj) > abs(peak_gap):   # peak само над on-side седмиците (без резолюцията)
                 peak_gap = gj
             j += 1
-        ep_counter += 1
         if close_idx is None:
             # Censored — стигнахме края на серията, още отворен.
             episodes.append(GapEpisode(
-                episode_id=_episode_id(weeks[open_idx], ep_counter),
+                episode_id=_episode_id(weeks[open_idx]),
                 open_index=open_idx, open_week=weeks[open_idx].label,
                 open_date=weeks[open_idx].week_end,
                 close_index=None, close_week=None, close_date=None,
@@ -126,7 +125,7 @@ def detect_episodes(weeks: list, gaps: list[float | None],
             break  # нищо след censored епизод
         else:
             episodes.append(GapEpisode(
-                episode_id=_episode_id(weeks[open_idx], ep_counter),
+                episode_id=_episode_id(weeks[open_idx]),
                 open_index=open_idx, open_week=weeks[open_idx].label,
                 open_date=weeks[open_idx].week_end,
                 close_index=close_idx, close_week=weeks[close_idx].label,
@@ -147,5 +146,27 @@ def _config_key(open_gap: float) -> str:
     return "gap_pos" if open_gap > 0 else "gap_neg"
 
 
-def _episode_id(open_week, counter: int) -> str:
-    return f"ep{counter:03d}_{open_week.label}"
+def _episode_id(open_week) -> str:
+    """Номерът на епизода е седмицата на отваряне: `ep_<ISO седмица>` (напр. ep_2026-W16).
+
+    Без пореден брояч: при престрояване по-ранен епизод може да се появи или изчезне и
+    броячът да се измести, а човешките присъди сочат номера (ПРОЦЕСМ4П2). В един регион
+    епизодите не се застъпват и следващият се отваря най-рано в затварящата седмица на
+    предишния (close_idx > open_idx), значи седмицата на отваряне е уникална.
+    """
+    return f"ep_{open_week.label}"
+
+
+_LEGACY_ID = re.compile(r"^ep\d+_(?P<label>.+)$")
+
+
+def canonical_episode_id(episode_id: str | None) -> str | None:
+    """Стар номер `epNNN_<етикет>` → `ep_<етикет>`; новият и всичко друго остават.
+
+    Чиста функция. Прилага се при ЧЕТЕНЕ (присъди, разрешения, машинни епизоди, ръчно
+    въведен номер в работния лист), така че записаните файлове не се пренаписват.
+    """
+    if not isinstance(episode_id, str):
+        return episode_id
+    m = _LEGACY_ID.match(episode_id.strip())
+    return f"ep_{m.group('label')}" if m else episode_id
