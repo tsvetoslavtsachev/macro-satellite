@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T03:26:35+00:00",
+  "generated_at": "2026-12-04T04:58:48+00:00",
   "week": {
     "label": "2026-W49",
     "start": "2026-11-30",
@@ -61,7 +61,7 @@
     }
   },
   "data_health": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-04",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -70,31 +70,31 @@
       "etf_prices": {
         "table": "etf_prices",
         "as_of": "2026-12-02",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 65532,
         "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-11-30",
-        "days_stale": 3,
+        "as_of": "2026-12-02",
+        "days_stale": 2,
         "stale_tolerable_days": 3,
-        "rows": 60254,
+        "rows": 60757,
         "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "days_stale": 2,
         "stale_tolerable_days": 14,
-        "rows": 70920,
+        "rows": 71511,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
         "as_of": "2026-11-17",
-        "days_stale": 16,
+        "days_stale": 17,
         "stale_tolerable_days": 17,
         "rows": 1064,
         "status": "live"
@@ -102,39 +102,39 @@
       "vrm": {
         "table": "vrm",
         "as_of": "2026-11-27",
-        "days_stale": 6,
+        "days_stale": 7,
         "stale_tolerable_days": 10,
         "rows": 23,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 102419,
+        "rows": 102921,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 127198,
+        "rows": 127798,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 106636,
+        "rows": 107139,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
         "as_of": "2026-11-28",
-        "days_stale": 5,
+        "days_stale": 6,
         "stale_tolerable_days": 7,
         "rows": 36,
         "status": "live"
@@ -142,7 +142,7 @@
       "eu_macro_state": {
         "table": "eu_macro_state",
         "as_of": "2026-11-28",
-        "days_stale": 5,
+        "days_stale": 6,
         "stale_tolerable_days": 7,
         "rows": 35,
         "status": "live"
@@ -150,7 +150,7 @@
       "cn_macro_state": {
         "table": "cn_macro_state",
         "as_of": "2026-12-01",
-        "days_stale": 2,
+        "days_stale": 3,
         "stale_tolerable_days": 7,
         "rows": 47,
         "status": "live"
@@ -158,7 +158,7 @@
       "jp_macro_state": {
         "table": "jp_macro_state",
         "as_of": "2026-11-30",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 7,
         "rows": 33,
         "status": "live"
@@ -166,7 +166,7 @@
       "bg_macro_state": {
         "table": "bg_macro_state",
         "as_of": "2026-11-30",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 7,
         "rows": 25,
         "status": "live"
