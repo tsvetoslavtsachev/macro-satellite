@@ -33,7 +33,7 @@
           },
           "eu": {
             "regime_key": "disinflation_cooling",
-            "regime_label_bg": "Дезинфлация и охлаждане (индикирани)",
+            "regime_label_bg": "Дезинфлация и охлаждане",
             "primary_driver": "stagflation_test",
             "cross_lens_divergences": 7,
             "composite_score": null,

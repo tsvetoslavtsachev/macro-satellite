@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:23:22+00:00",
+  "generated_at": "2026-12-05T22:44:19+00:00",
   "week": "2026-W49",
   "organism_health": {
     "checked_at": "2026-12-05",
@@ -121,7 +121,7 @@
     },
     "eu": {
       "regime": "disinflation_cooling",
-      "label": "Дезинфлация и охлаждане (индикирани)",
+      "label": "Дезинфлация и охлаждане",
       "as_of": "2026-12-05",
       "divergences": 7
     },
