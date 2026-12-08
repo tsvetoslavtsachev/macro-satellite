@@ -1,0 +1,252 @@
+{
+  "date_a": "2026-12-04",
+  "date_b": "2026-12-07",
+  "interval_days": 3,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 138.580002,
+      "price_b": 135.470001,
+      "interval_change": -0.02244191770180526,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 62.91,
+      "price_b": 62.490002,
+      "interval_change": -0.006676172309648676,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 52.880001,
+      "price_b": 50.18,
+      "interval_change": -0.0510590194580367,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 30.129999,
+      "price_b": 29.58,
+      "interval_change": -0.018254199079130506,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 346.910004,
+      "price_b": 346.380005,
+      "interval_change": -0.0015277708739700468,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 80.510002,
+      "price_b": 80.629997,
+      "interval_change": 0.0014904359336620487,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 30.01,
+      "price_b": 29.93,
+      "interval_change": -0.002665778073975389,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 728.080017,
+      "price_b": 721.140015,
+      "interval_change": -0.009531922093667378,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 654.409973,
+      "price_b": 644.159973,
+      "interval_change": -0.015662964231750842,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-04",
+      "date_b": "2026-12-07",
+      "price_a": 275.799988,
+      "price_b": 271.440002,
+      "interval_change": -0.015808506851711646,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-04",
+    "date_b": "2026-12-07",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=503, b=0"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-04",
+    "date_b": "2026-12-07",
+    "events": {
+      "entered_stable_winner_1m": [
+        "AIXA.DE",
+        "BMPS.MI",
+        "GL9.IR",
+        "METSO.HE",
+        "NDX1.DE",
+        "RBI.VI",
+        "REP.MC"
+      ],
+      "exited_stable_winner_1m": [
+        "ASML.AS",
+        "BEZ.L",
+        "COFB.BR",
+        "GLEN.L",
+        "NESTE.HE",
+        "PKO.WA",
+        "PUM.DE",
+        "SWED-A.ST"
+      ],
+      "entered_stable_winner_3m": [
+        "A5G.IR",
+        "ABN.AS",
+        "BMPS.MI",
+        "ELE.MC",
+        "TIT.MI",
+        "VWS.CO",
+        "ZEG.L"
+      ],
+      "exited_stable_winner_3m": [
+        "ING.WA"
+      ],
+      "entered_quality_dip_1m": [
+        "ASML.AS",
+        "BEZ.L",
+        "COFB.BR",
+        "GLEN.L",
+        "NESTE.HE",
+        "PKO.WA",
+        "PUM.DE",
+        "SWED-A.ST"
+      ],
+      "exited_quality_dip_1m": [
+        "AIXA.DE",
+        "BAMI.MI",
+        "BMPS.MI",
+        "GL9.IR",
+        "METSO.HE",
+        "NDX1.DE",
+        "RBI.VI",
+        "REP.MC"
+      ],
+      "entered_quality_dip_3m": [
+        "ING.WA"
+      ],
+      "exited_quality_dip_3m": [
+        "A5G.IR",
+        "ABN.AS",
+        "BAMI.MI",
+        "BMPS.MI",
+        "ELE.MC",
+        "TIT.MI",
+        "VWS.CO",
+        "ZEG.L"
+      ],
+      "entered_faded_bounce_1m": [
+        "BEI.DE",
+        "BWY.L",
+        "HEI.DE",
+        "ICG.L",
+        "MNDI.L",
+        "SAP.DE",
+        "WISE.L"
+      ],
+      "exited_faded_bounce_1m": [
+        "DGE.L",
+        "GFC.PA",
+        "MRO.L",
+        "SQN.SW"
+      ],
+      "entered_faded_bounce_3m": [
+        "PRX.AS",
+        "SAMPO.HE"
+      ],
+      "exited_faded_bounce_3m": [
+        "DGE.L",
+        "EL.PA",
+        "EQT.ST",
+        "GFC.PA",
+        "MRO.L"
+      ]
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-04",
+    "date_b": "2026-12-07",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-08T15:10:47.795419+00:00"
+}
