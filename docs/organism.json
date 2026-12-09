@@ -1,78 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T15:13:23+00:00",
+  "generated_at": "2026-12-09T17:41:32+00:00",
   "week": "2026-W50",
   "organism_health": {
-    "checked_at": "2026-12-08",
-    "n_live": 12,
-    "n_stale": 1,
+    "checked_at": "2026-12-09",
+    "n_live": 13,
+    "n_stale": 0,
     "n_missing": 0,
-    "any_dead": true,
+    "any_dead": false,
     "sources": {
       "etf_prices": {
         "status": "live",
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-08",
         "days_stale": 1
       },
       "sp500_rotation": {
-        "status": "stale",
-        "as_of": "2026-12-04",
-        "days_stale": 4
+        "status": "live",
+        "as_of": "2026-12-07",
+        "days_stale": 2
       },
       "stoxx600_rotation": {
         "status": "live",
         "as_of": "2026-12-07",
-        "days_stale": 1
+        "days_stale": 2
       },
       "cot_monitor": {
         "status": "live",
         "as_of": "2026-12-01",
-        "days_stale": 7
+        "days_stale": 8
       },
       "vrm": {
         "status": "live",
         "as_of": "2026-12-04",
-        "days_stale": 4
+        "days_stale": 5
       },
       "sp500_momentum": {
         "status": "live",
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "days_stale": 0
       },
       "stoxx600_momentum": {
         "status": "live",
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "days_stale": 0
       },
       "stock_selection": {
         "status": "live",
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "days_stale": 0
       },
       "us_macro_state": {
         "status": "live",
         "as_of": "2026-12-05",
-        "days_stale": 3
+        "days_stale": 4
       },
       "eu_macro_state": {
         "status": "live",
         "as_of": "2026-12-05",
-        "days_stale": 3
+        "days_stale": 4
       },
       "cn_macro_state": {
         "status": "live",
         "as_of": "2026-12-07",
-        "days_stale": 1
+        "days_stale": 2
       },
       "jp_macro_state": {
         "status": "live",
         "as_of": "2026-12-07",
-        "days_stale": 1
+        "days_stale": 2
       },
       "bg_macro_state": {
         "status": "live",
         "as_of": "2026-12-07",
-        "days_stale": 1
+        "days_stale": 2
       }
     }
   },
@@ -106,11 +106,11 @@
   "barometer": {
     "available": true,
     "alarm_count": 1,
-    "base_count": 7,
-    "net": -6,
+    "base_count": 6,
+    "net": -5,
     "has_confluence": true,
     "direction": "base",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-07"
   },
   "macro": {
     "us": {
