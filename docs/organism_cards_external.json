@@ -4,7 +4,7 @@
   "mandate": "INIT-22 E1b external citizens (organism/MANDATE-E1B-external-citizens.md)",
   "scope": "12 external-citizen organs carded into E1 schema v1. INTERNAL satellite file; the public organism.json is NOT touched.",
   "reading_convention": "reading=null on EVERY external card (E1 s3): none carries a pre-existing confirm/diverge logic, so a reading would be a new classification. The macro-regime card exposes the VRM<->macro-table values side by side but computes NO verdict -- that divergence is E4 territory (mandate item 2).",
-  "reference_date": "2026-12-10",
+  "reference_date": "2026-12-11",
   "n_cards": 12,
   "n_unavailable": 1,
   "unavailable": [
@@ -29,7 +29,7 @@
             "cross_lens_divergences": 6,
             "composite_score": null,
             "methodology": "tanh-z-lens",
-            "as_of": "2026-12-05"
+            "as_of": "2026-12-11"
           },
           "eu": {
             "regime_key": "disinflation_cooling",
@@ -57,7 +57,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB {us,eu,cn}_macro_state + vrm (data-core-live overlay)",
       "schema_version": "v1"
     },
@@ -69,15 +69,15 @@
       "cadence": "weekly",
       "horizon": "седмица",
       "state": {
-        "alarm_count": 1,
+        "alarm_count": 2,
         "base_count": 6,
-        "net": -5,
+        "net": -4,
         "has_confluence": true,
-        "direction": "base",
+        "direction": "alarm",
         "n_indicators": 10,
         "indicators": {
           "HY-spread": {
-            "value": 3.6,
+            "value": 3.65,
             "zone": "alarm",
             "trend": "up"
           },
@@ -87,42 +87,42 @@
             "trend": "flat"
           },
           "GLD/TLT": {
-            "value": 4.29,
+            "value": 4.28,
             "zone": "base",
             "trend": "flat"
           },
           "VIX": {
-            "value": 21.47,
-            "zone": "gray",
+            "value": 25.77,
+            "zone": "alarm",
             "trend": "down"
           },
           "10Y breakeven": {
-            "value": 2.11,
+            "value": 2.13,
             "zone": "base",
             "trend": "down"
           },
           "MOVE": {
-            "value": 88.74,
+            "value": 86.09,
             "zone": "base",
             "trend": "down"
           },
           "HYG/LQD": {
-            "value": 0.7383,
+            "value": 0.7367,
             "zone": "base",
             "trend": "flat"
           },
           "XLY/XLP": {
-            "value": 1.2741,
+            "value": 1.288,
             "zone": "gray",
             "trend": "flat"
           },
           "IWM/SPY": {
-            "value": 0.3734,
+            "value": 0.3724,
             "zone": "base",
             "trend": "up"
           },
           "VUG/VTV": {
-            "value": 0.3572,
+            "value": 0.3546,
             "zone": "base",
             "trend": "flat"
           }
@@ -131,7 +131,7 @@
       },
       "reading": null,
       "epistemic_label": "validated",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "ETF-rotationradar/barometer_feed.json (snapshot[] + confluence{})",
       "schema_version": "v1"
     },
@@ -157,7 +157,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "treasury-funding-radar/funding_state.json",
       "schema_version": "v1"
     },
@@ -175,7 +175,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "ETF-rotationradar/data.json (etfs[])",
       "schema_version": "v1"
     },
@@ -252,13 +252,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 502,
-        "n_snapshots": 211,
+        "n_snapshots": 212,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB sp500_momentum",
       "schema_version": "v1"
     },
@@ -271,13 +271,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 600,
-        "n_snapshots": 224,
+        "n_snapshots": 225,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB stoxx600_momentum",
       "schema_version": "v1"
     },
@@ -290,13 +290,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 124,
+        "n_snapshots": 125,
         "score_field": "current_rank/quadrant",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "satellite DuckDB rotation_us",
       "schema_version": "v1"
     },
@@ -328,13 +328,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 219,
+        "n_snapshots": 220,
         "score_field": "composite_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB stock_selection",
       "schema_version": "v1"
     },
@@ -351,7 +351,7 @@
         "n_z_symbols": 22,
         "n_parallels": 3,
         "persistent_anomalies": {
-          "us": 8,
+          "us": 7,
           "eu": 9,
           "cn": 5
         },
@@ -359,7 +359,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "macro-satellite docs/state.json (self)",
       "schema_version": "v1"
     }
