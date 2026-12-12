@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:30:48+00:00",
+  "generated_at": "2026-12-12T06:25:40+00:00",
   "week": "2026-W50",
   "organism_health": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-12",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -12,67 +12,67 @@
       "etf_prices": {
         "status": "live",
         "as_of": "2026-12-11",
-        "days_stale": 0
+        "days_stale": 1
       },
       "sp500_rotation": {
         "status": "live",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "days_stale": 1
       },
       "stoxx600_rotation": {
         "status": "live",
         "as_of": "2026-12-07",
-        "days_stale": 4
+        "days_stale": 5
       },
       "cot_monitor": {
         "status": "live",
-        "as_of": "2026-12-01",
-        "days_stale": 10
+        "as_of": "2026-12-08",
+        "days_stale": 4
       },
       "vrm": {
         "status": "live",
-        "as_of": "2026-12-04",
-        "days_stale": 7
+        "as_of": "2026-12-11",
+        "days_stale": 1
       },
       "sp500_momentum": {
         "status": "live",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-12",
         "days_stale": 0
       },
       "stoxx600_momentum": {
         "status": "live",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-12",
         "days_stale": 0
       },
       "stock_selection": {
         "status": "live",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-12",
         "days_stale": 0
       },
       "us_macro_state": {
         "status": "live",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-12",
         "days_stale": 0
       },
       "eu_macro_state": {
         "status": "live",
-        "as_of": "2026-12-05",
-        "days_stale": 6
+        "as_of": "2026-12-12",
+        "days_stale": 0
       },
       "cn_macro_state": {
         "status": "live",
-        "as_of": "2026-12-07",
-        "days_stale": 4
+        "as_of": "2026-12-12",
+        "days_stale": 0
       },
       "jp_macro_state": {
         "status": "live",
-        "as_of": "2026-12-07",
-        "days_stale": 4
+        "as_of": "2026-12-12",
+        "days_stale": 0
       },
       "bg_macro_state": {
         "status": "live",
-        "as_of": "2026-12-07",
-        "days_stale": 4
+        "as_of": "2026-12-12",
+        "days_stale": 0
       }
     }
   },
@@ -85,9 +85,9 @@
     "gms": "0/8 LOW",
     "ks_active": false,
     "ks_status": "неактивен",
-    "ks_as_of": "2026-12-04",
+    "ks_as_of": "2026-12-11",
     "ks_stale": false,
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-11"
   },
   "funding": {
     "available": true,
@@ -101,34 +101,34 @@
       "5": "green"
     },
     "any_dead": false,
-    "as_of": "2026-12-11"
+    "as_of": "2026-12-12"
   },
   "barometer": {
     "available": true,
-    "alarm_count": 2,
-    "base_count": 6,
-    "net": -4,
+    "alarm_count": 1,
+    "base_count": 7,
+    "net": -6,
     "has_confluence": true,
-    "direction": "alarm",
-    "as_of": "2026-12-10"
+    "direction": "base",
+    "as_of": "2026-12-11"
   },
   "macro": {
     "us": {
       "regime": "transition",
       "label": "Преходно / смесено",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "divergences": 6
     },
     "eu": {
       "regime": "disinflation_cooling",
       "label": "Дезинфлация и охлаждане",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-12",
       "divergences": 7
     },
     "cn": {
       "regime": "deteriorating",
       "label": "ВЛОШАВАЩ СЕ",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-12",
       "divergences": 3
     }
   },

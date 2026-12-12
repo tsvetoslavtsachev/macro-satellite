@@ -4,14 +4,16 @@
   "mandate": "INIT-22 E1b external citizens (organism/MANDATE-E1B-external-citizens.md)",
   "scope": "12 external-citizen organs carded into E1 schema v1. INTERNAL satellite file; the public organism.json is NOT touched.",
   "reading_convention": "reading=null on EVERY external card (E1 s3): none carries a pre-existing confirm/diverge logic, so a reading would be a new classification. The macro-regime card exposes the VRM<->macro-table values side by side but computes NO verdict -- that divergence is E4 territory (mandate item 2).",
-  "reference_date": "2026-12-11",
+  "reference_date": "2026-12-12",
   "n_cards": 12,
   "n_unavailable": 1,
   "unavailable": [
     "ai-hype"
   ],
-  "n_stale": 0,
-  "stale": [],
+  "n_stale": 1,
+  "stale": [
+    "rotation-stoxx"
+  ],
   "cards": [
     {
       "organ_id": "macro-regime",
@@ -29,7 +31,7 @@
             "cross_lens_divergences": 6,
             "composite_score": null,
             "methodology": "tanh-z-lens",
-            "as_of": "2026-12-11"
+            "as_of": "2026-12-12"
           },
           "eu": {
             "regime_key": "disinflation_cooling",
@@ -38,26 +40,26 @@
             "cross_lens_divergences": 7,
             "composite_score": null,
             "methodology": "tanh-z-lens",
-            "as_of": "2026-12-05"
+            "as_of": "2026-12-12"
           },
           "cn": {
             "regime_key": "deteriorating",
             "regime_label_bg": "ВЛОШАВАЩ СЕ",
             "primary_driver": null,
             "cross_lens_divergences": 3,
-            "composite_score": 38.9,
+            "composite_score": 39.1,
             "methodology": "percentile-composite",
-            "as_of": "2026-12-07"
+            "as_of": "2026-12-12"
           }
         },
         "vrm_regime": "REFLATION",
-        "vrm_as_of": "2026-12-04",
+        "vrm_as_of": "2026-12-11",
         "note": "China composite_score = percentile methodology; US/EU = tanh-z lens scores (Г7 open). reading=null: VRM<->macro divergence is E4.",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "satellite DuckDB {us,eu,cn}_macro_state + vrm (data-core-live overlay)",
       "schema_version": "v1"
     },
@@ -69,60 +71,60 @@
       "cadence": "weekly",
       "horizon": "седмица",
       "state": {
-        "alarm_count": 2,
-        "base_count": 6,
-        "net": -4,
+        "alarm_count": 1,
+        "base_count": 7,
+        "net": -6,
         "has_confluence": true,
-        "direction": "alarm",
+        "direction": "base",
         "n_indicators": 10,
         "indicators": {
           "HY-spread": {
-            "value": 3.65,
+            "value": 3.76,
             "zone": "alarm",
             "trend": "up"
           },
           "XLE/SPY": {
-            "value": 0.0865,
+            "value": 0.0834,
             "zone": "gray",
             "trend": "flat"
           },
           "GLD/TLT": {
-            "value": 4.28,
+            "value": 4.17,
             "zone": "base",
-            "trend": "flat"
+            "trend": "up"
           },
           "VIX": {
-            "value": 25.77,
-            "zone": "alarm",
+            "value": 23.25,
+            "zone": "gray",
             "trend": "down"
           },
           "10Y breakeven": {
-            "value": 2.13,
+            "value": 2.09,
             "zone": "base",
             "trend": "down"
           },
           "MOVE": {
-            "value": 86.09,
+            "value": 87.59,
             "zone": "base",
             "trend": "down"
           },
           "HYG/LQD": {
-            "value": 0.7367,
+            "value": 0.7334,
             "zone": "base",
             "trend": "flat"
           },
           "XLY/XLP": {
-            "value": 1.288,
-            "zone": "gray",
+            "value": 1.2911,
+            "zone": "base",
             "trend": "flat"
           },
           "IWM/SPY": {
-            "value": 0.3724,
+            "value": 0.3733,
             "zone": "base",
-            "trend": "up"
+            "trend": "flat"
           },
           "VUG/VTV": {
-            "value": 0.3546,
+            "value": 0.3594,
             "zone": "base",
             "trend": "flat"
           }
@@ -131,7 +133,7 @@
       },
       "reading": null,
       "epistemic_label": "validated",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "ETF-rotationradar/barometer_feed.json (snapshot[] + confluence{})",
       "schema_version": "v1"
     },
@@ -157,7 +159,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "treasury-funding-radar/funding_state.json",
       "schema_version": "v1"
     },
@@ -175,7 +177,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "ETF-rotationradar/data.json (etfs[])",
       "schema_version": "v1"
     },
@@ -190,20 +192,20 @@
         "n_series": 7,
         "series": {
           "oil_brent_close": {
-            "value": 89.84,
-            "as_of": "2026-12-10"
+            "value": 84.77,
+            "as_of": "2026-12-11"
           },
           "oil_brent_m1_m2": {
-            "value": 2.01,
-            "as_of": "2026-12-10"
+            "value": 1.73,
+            "as_of": "2026-12-11"
           },
           "oil_brent_wti_spread": {
-            "value": 7.82,
-            "as_of": "2026-12-10"
+            "value": 7.57,
+            "as_of": "2026-12-11"
           },
           "oil_cot_wti_mm_pctile": {
-            "value": 2.5,
-            "as_of": "2026-12-01"
+            "value": 1.5,
+            "as_of": "2026-12-08"
           },
           "oil_eia_crude_deviation": {
             "value": 2.28,
@@ -214,15 +216,15 @@
             "as_of": "2026-12-04"
           },
           "oil_wti_close": {
-            "value": 82.02,
-            "as_of": "2026-12-10"
+            "value": 77.2,
+            "as_of": "2026-12-11"
           }
         },
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "data-core canonical oil_*.json (6 series)",
       "schema_version": "v1"
     },
@@ -252,13 +254,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 502,
-        "n_snapshots": 212,
+        "n_snapshots": 213,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "satellite DuckDB sp500_momentum",
       "schema_version": "v1"
     },
@@ -271,13 +273,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 600,
-        "n_snapshots": 225,
+        "n_snapshots": 226,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "satellite DuckDB stoxx600_momentum",
       "schema_version": "v1"
     },
@@ -290,13 +292,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 125,
+        "n_snapshots": 126,
         "score_field": "current_rank/quadrant",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB rotation_us",
       "schema_version": "v1"
     },
@@ -311,7 +313,7 @@
         "n_names_latest": 591,
         "n_snapshots": 123,
         "score_field": "current_rank/quadrant",
-        "stale": false
+        "stale": true
       },
       "reading": null,
       "epistemic_label": "context",
@@ -328,13 +330,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 220,
+        "n_snapshots": 221,
         "score_field": "composite_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "satellite DuckDB stock_selection",
       "schema_version": "v1"
     },
@@ -352,14 +354,14 @@
         "n_parallels": 3,
         "persistent_anomalies": {
           "us": 7,
-          "eu": 9,
+          "eu": 10,
           "cn": 5
         },
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "source": "macro-satellite docs/state.json (self)",
       "schema_version": "v1"
     }
