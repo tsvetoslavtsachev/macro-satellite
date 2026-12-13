@@ -10,10 +10,8 @@
   "unavailable": [
     "ai-hype"
   ],
-  "n_stale": 1,
-  "stale": [
-    "rotation-stoxx"
-  ],
+  "n_stale": 0,
+  "stale": [],
   "cards": [
     {
       "organ_id": "macro-regime",
@@ -306,18 +304,18 @@
       "organ_id": "rotation-stoxx",
       "floor": "sectors",
       "taxonomy_layer": "belt",
-      "measures": "Ротационен радар (STOXX600) -- per-акция квадрант/ранг; 591 имена в последната снимка.",
+      "measures": "Ротационен радар (STOXX600) -- per-акция квадрант/ранг; 593 имена в последната снимка.",
       "cadence": "daily",
       "horizon": "1-3м",
       "state": {
-        "n_names_latest": 591,
-        "n_snapshots": 123,
+        "n_names_latest": 593,
+        "n_snapshots": 124,
         "score_field": "current_rank/quadrant",
-        "stale": true
+        "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-11",
       "source": "satellite DuckDB rotation_eu",
       "schema_version": "v1"
     },
