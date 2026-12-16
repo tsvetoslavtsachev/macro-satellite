@@ -10,10 +10,8 @@
   "unavailable": [
     "ai-hype"
   ],
-  "n_stale": 1,
-  "stale": [
-    "rotation-sp500"
-  ],
+  "n_stale": 0,
+  "stale": [],
   "cards": [
     {
       "organ_id": "macro-regime",
@@ -71,60 +69,60 @@
       "cadence": "weekly",
       "horizon": "седмица",
       "state": {
-        "alarm_count": 2,
+        "alarm_count": 1,
         "base_count": 7,
-        "net": -5,
+        "net": -6,
         "has_confluence": true,
-        "direction": "alarm",
+        "direction": "base",
         "n_indicators": 10,
         "indicators": {
           "HY-spread": {
-            "value": 3.8,
+            "value": 3.85,
             "zone": "alarm",
             "trend": "flat"
           },
           "XLE/SPY": {
-            "value": 0.0834,
+            "value": 0.0826,
             "zone": "gray",
             "trend": "flat"
           },
           "GLD/TLT": {
-            "value": 4.17,
+            "value": 4.14,
             "zone": "base",
             "trend": "up"
           },
           "VIX": {
-            "value": 25.13,
-            "zone": "alarm",
+            "value": 24.23,
+            "zone": "gray",
             "trend": "down"
           },
           "10Y breakeven": {
-            "value": 2.08,
+            "value": 2.07,
             "zone": "base",
             "trend": "down"
           },
           "MOVE": {
-            "value": 92.15,
+            "value": 92.36,
             "zone": "base",
             "trend": "down"
           },
           "HYG/LQD": {
-            "value": 0.7334,
+            "value": 0.7312,
             "zone": "base",
             "trend": "flat"
           },
           "XLY/XLP": {
-            "value": 1.2911,
+            "value": 1.2959,
             "zone": "base",
             "trend": "flat"
           },
           "IWM/SPY": {
-            "value": 0.3733,
+            "value": 0.3727,
             "zone": "base",
             "trend": "flat"
           },
           "VUG/VTV": {
-            "value": 0.36,
+            "value": 0.3579,
             "zone": "base",
             "trend": "flat"
           }
@@ -133,7 +131,7 @@
       },
       "reading": null,
       "epistemic_label": "validated",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "source": "ETF-rotationradar/barometer_feed.json (snapshot[] + confluence{})",
       "schema_version": "v1"
     },
@@ -159,7 +157,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "treasury-funding-radar/funding_state.json",
       "schema_version": "v1"
     },
@@ -177,7 +175,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "source": "ETF-rotationradar/data.json (etfs[])",
       "schema_version": "v1"
     },
@@ -268,11 +266,11 @@
       "organ_id": "momentum-stoxx",
       "floor": "stocks",
       "taxonomy_layer": "belt",
-      "measures": "Моментум ранг (STOXX600) -- per-акция momentum_score; 599 имена в последната снимка.",
+      "measures": "Моментум ранг (STOXX600) -- per-акция momentum_score; 600 имена в последната снимка.",
       "cadence": "daily",
       "horizon": "1-3м",
       "state": {
-        "n_names_latest": 599,
+        "n_names_latest": 600,
         "n_snapshots": 229,
         "score_field": "momentum_score",
         "stale": false
@@ -292,13 +290,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 126,
+        "n_snapshots": 127,
         "score_field": "current_rank/quadrant",
-        "stale": true
+        "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "source": "satellite DuckDB rotation_us",
       "schema_version": "v1"
     },
@@ -311,13 +309,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 593,
-        "n_snapshots": 125,
+        "n_snapshots": 126,
         "score_field": "current_rank/quadrant",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "satellite DuckDB rotation_eu",
       "schema_version": "v1"
     },

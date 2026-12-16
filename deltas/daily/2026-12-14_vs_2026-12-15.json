@@ -130,7 +130,7 @@
     "date_b": "2026-12-15",
     "events": {
       "_warning": [
-        "empty snapshot: a=0, b=0"
+        "empty snapshot: a=0, b=503"
       ]
     }
   },
@@ -139,8 +139,74 @@
     "date_a": "2026-12-14",
     "date_b": "2026-12-15",
     "events": {
-      "_warning": [
-        "empty snapshot: a=593, b=0"
+      "entered_stable_winner_1m": [
+        "A5G.IR",
+        "ALE.WA",
+        "BIRG.IR",
+        "SWED-A.ST",
+        "UHR.SW"
+      ],
+      "exited_stable_winner_1m": [
+        "DHER.DE",
+        "IHG.L",
+        "MT.AS",
+        "RBI.VI",
+        "SDZ.SW",
+        "UNI.MI"
+      ],
+      "entered_stable_winner_3m": [
+        "ALE.WA",
+        "PUM.DE"
+      ],
+      "exited_stable_winner_3m": [
+        "ELE.MC",
+        "RBI.VI",
+        "SGRO.L",
+        "ZEG.L"
+      ],
+      "entered_quality_dip_1m": [
+        "DHER.DE",
+        "IHG.L",
+        "MT.AS",
+        "RBI.VI",
+        "SDZ.SW",
+        "UNI.MI"
+      ],
+      "exited_quality_dip_1m": [
+        "A5G.IR",
+        "BIRG.IR",
+        "SWED-A.ST",
+        "UHR.SW"
+      ],
+      "entered_quality_dip_3m": [
+        "ELE.MC",
+        "RBI.VI",
+        "SGRO.L",
+        "ZEG.L"
+      ],
+      "exited_quality_dip_3m": [
+        "PUM.DE"
+      ],
+      "entered_faded_bounce_1m": [
+        "HOLM-B.ST",
+        "SAP.DE",
+        "UMG.AS",
+        "WISE.L"
+      ],
+      "exited_faded_bounce_1m": [
+        "BIM.PA",
+        "RNO.PA"
+      ],
+      "entered_faded_bounce_3m": [
+        "BOL.PA",
+        "MNDI.L",
+        "MRO.L"
+      ],
+      "exited_faded_bounce_3m": [
+        "BEI.DE",
+        "CVC.AS",
+        "RNO.PA",
+        "VEND.OL"
       ]
     }
   },
@@ -161,5 +227,5 @@
     "gms_delta": null,
     "found_both": false
   },
-  "generated_at": "2026-12-16T00:01:38.901431+00:00"
+  "generated_at": "2026-12-16T15:03:35.856883+00:00"
 }

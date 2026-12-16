@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:03:49+00:00",
+  "generated_at": "2026-12-16T15:06:22+00:00",
   "week": "2026-W51",
   "organism_health": {
     "checked_at": "2026-12-16",
-    "n_live": 12,
-    "n_stale": 1,
+    "n_live": 13,
+    "n_stale": 0,
     "n_missing": 0,
-    "any_dead": true,
+    "any_dead": false,
     "sources": {
       "etf_prices": {
         "status": "live",
@@ -15,14 +15,14 @@
         "days_stale": 1
       },
       "sp500_rotation": {
-        "status": "stale",
-        "as_of": "2026-12-11",
-        "days_stale": 5
+        "status": "live",
+        "as_of": "2026-12-15",
+        "days_stale": 1
       },
       "stoxx600_rotation": {
         "status": "live",
-        "as_of": "2026-12-14",
-        "days_stale": 2
+        "as_of": "2026-12-15",
+        "days_stale": 1
       },
       "cot_monitor": {
         "status": "live",
@@ -101,16 +101,16 @@
       "5": "green"
     },
     "any_dead": false,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
   },
   "barometer": {
     "available": true,
-    "alarm_count": 2,
+    "alarm_count": 1,
     "base_count": 7,
-    "net": -5,
+    "net": -6,
     "has_confluence": true,
-    "direction": "alarm",
-    "as_of": "2026-12-11"
+    "direction": "base",
+    "as_of": "2026-12-15"
   },
   "macro": {
     "us": {

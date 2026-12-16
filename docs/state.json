@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T00:01:39+00:00",
+  "generated_at": "2026-12-16T15:03:37+00:00",
   "week": {
     "label": "2026-W51",
     "start": "2026-12-14",
@@ -62,10 +62,10 @@
   },
   "data_health": {
     "checked_at": "2026-12-16",
-    "n_live": 12,
-    "n_stale": 1,
+    "n_live": 13,
+    "n_stale": 0,
     "n_missing": 0,
-    "any_dead": true,
+    "any_dead": false,
     "sources": {
       "etf_prices": {
         "table": "etf_prices",
@@ -77,18 +77,18 @@
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-12-11",
-        "days_stale": 5,
+        "as_of": "2026-12-15",
+        "days_stale": 1,
         "stale_tolerable_days": 3,
-        "rows": 63272,
-        "status": "stale"
+        "rows": 63775,
+        "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-14",
-        "days_stale": 2,
+        "as_of": "2026-12-15",
+        "days_stale": 1,
         "stale_tolerable_days": 14,
-        "rows": 73879,
+        "rows": 74472,
         "status": "live"
       },
       "cot_monitor": {
@@ -120,7 +120,7 @@
         "as_of": "2026-12-16",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 134395,
+        "rows": 134396,
         "status": "live"
       },
       "stock_selection": {
