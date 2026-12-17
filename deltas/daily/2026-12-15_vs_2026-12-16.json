@@ -1,0 +1,211 @@
+{
+  "date_a": "2026-12-15",
+  "date_b": "2026-12-16",
+  "interval_days": 1,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 127.714996,
+      "price_b": 132.339996,
+      "interval_change": 0.03621344513059377,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 57.27,
+      "price_b": 57.189999,
+      "interval_change": -0.0013969093766370566,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 49.299999,
+      "price_b": 46.380001,
+      "interval_change": -0.05922916955840096,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 28.690001,
+      "price_b": 28.65,
+      "interval_change": -0.0013942488186040602,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 340.109985,
+      "price_b": 335.089996,
+      "interval_change": -0.014759898919168735,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 82.205002,
+      "price_b": 81.639999,
+      "interval_change": -0.006873097576227671,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 30.254999,
+      "price_b": 30.5,
+      "interval_change": 0.008097868388625473,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 693.5,
+      "price_b": 696.150024,
+      "interval_change": 0.0038212314347512155,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 632.275024,
+      "price_b": 638.940002,
+      "interval_change": 0.010541264081308954,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-15",
+      "date_b": "2026-12-16",
+      "price_a": 258.440002,
+      "price_b": 258.540009,
+      "interval_change": 0.00038696408925109615,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-15",
+    "date_b": "2026-12-16",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=503, b=0"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-15",
+    "date_b": "2026-12-16",
+    "events": {
+      "entered_stable_winner_1m": [
+        "GL9.IR",
+        "ING.WA",
+        "SOBI.ST"
+      ],
+      "exited_stable_winner_1m": [
+        "A5G.IR",
+        "BIRG.IR",
+        "UHR.SW"
+      ],
+      "entered_stable_winner_3m": [
+        "ABN.AS"
+      ],
+      "exited_stable_winner_3m": [
+        "AAL.L",
+        "PUM.DE"
+      ],
+      "entered_quality_dip_1m": [
+        "A5G.IR",
+        "BIRG.IR",
+        "UHR.SW"
+      ],
+      "exited_quality_dip_1m": [
+        "GL9.IR",
+        "ING.WA",
+        "SOBI.ST"
+      ],
+      "entered_quality_dip_3m": [
+        "AAL.L",
+        "PUM.DE"
+      ],
+      "exited_quality_dip_3m": [
+        "ABN.AS"
+      ],
+      "entered_faded_bounce_1m": [
+        "MNDI.L",
+        "RED.MC"
+      ],
+      "exited_faded_bounce_1m": [
+        "BWY.L",
+        "WISE.L"
+      ],
+      "entered_faded_bounce_3m": [
+        "CVC.AS",
+        "UMG.AS"
+      ],
+      "exited_faded_bounce_3m": [
+        "TOM.OL"
+      ]
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-15",
+    "date_b": "2026-12-16",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-17T10:46:29.603852+00:00"
+}
