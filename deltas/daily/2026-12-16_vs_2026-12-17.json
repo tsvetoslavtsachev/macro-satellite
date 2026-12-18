@@ -1,0 +1,178 @@
+{
+  "date_a": "2026-12-16",
+  "date_b": "2026-12-17",
+  "interval_days": 1,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 132.339996,
+      "price_b": 136.020004,
+      "interval_change": 0.027807224657918184,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 57.189999,
+      "price_b": 58.689999,
+      "interval_change": 0.02622836206029655,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "error": "ERROR: DFEN: expected rows for 2026-12-16 and 2026-12-17, got 1 ([Timestamp('2026-12-16 00:00:00')])"
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 28.65,
+      "price_b": 30.09,
+      "interval_change": 0.05026178010471205,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 335.089996,
+      "price_b": 339.190002,
+      "interval_change": 0.012235536867534647,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 81.639999,
+      "price_b": 80.580002,
+      "interval_change": -0.012983794867513554,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 30.5,
+      "price_b": 30.34,
+      "interval_change": -0.0052459016393442415,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 696.150024,
+      "price_b": 719.140015,
+      "interval_change": 0.03302447778124318,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 638.940002,
+      "price_b": 667.390015,
+      "interval_change": 0.04452689283961897,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-16",
+      "date_b": "2026-12-17",
+      "price_a": 258.540009,
+      "price_b": 264.920013,
+      "interval_change": 0.02467704717995889,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-16",
+    "date_b": "2026-12-17",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=503, b=0"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-16",
+    "date_b": "2026-12-17",
+    "events": {
+      "entered_stable_winner_1m": [],
+      "exited_stable_winner_1m": [],
+      "entered_stable_winner_3m": [],
+      "exited_stable_winner_3m": [
+        "JYSK.CO"
+      ],
+      "entered_quality_dip_1m": [],
+      "exited_quality_dip_1m": [],
+      "entered_quality_dip_3m": [
+        "JYSK.CO"
+      ],
+      "exited_quality_dip_3m": [],
+      "entered_faded_bounce_1m": [
+        "BEIJ-B.ST"
+      ],
+      "exited_faded_bounce_1m": [],
+      "entered_faded_bounce_3m": [
+        "BEIJ-B.ST",
+        "BZU.MI",
+        "RMS.PA",
+        "SHL.DE",
+        "TOM.OL"
+      ],
+      "exited_faded_bounce_3m": []
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-16",
+    "date_b": "2026-12-17",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-18T10:19:24.245597+00:00"
+}
