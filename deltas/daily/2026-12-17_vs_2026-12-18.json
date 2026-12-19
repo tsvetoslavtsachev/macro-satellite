@@ -140,19 +140,21 @@
     "date_b": "2026-12-18",
     "events": {
       "entered_stable_winner_1m": [],
-      "exited_stable_winner_1m": [],
+      "exited_stable_winner_1m": [
+        "BEZ.L",
+        "ING.WA"
+      ],
       "entered_stable_winner_3m": [
         "ABI.BR",
         "INGA.AS"
       ],
-      "exited_stable_winner_3m": [
-        "PKO.WA"
+      "exited_stable_winner_3m": [],
+      "entered_quality_dip_1m": [
+        "BEZ.L",
+        "ING.WA"
       ],
-      "entered_quality_dip_1m": [],
       "exited_quality_dip_1m": [],
-      "entered_quality_dip_3m": [
-        "PKO.WA"
-      ],
+      "entered_quality_dip_3m": [],
       "exited_quality_dip_3m": [
         "ABI.BR",
         "INGA.AS"
@@ -186,5 +188,5 @@
     "gms_delta": null,
     "found_both": false
   },
-  "generated_at": "2026-12-19T09:09:53.764198+00:00"
+  "generated_at": "2026-12-19T19:48:04.066177+00:00"
 }
