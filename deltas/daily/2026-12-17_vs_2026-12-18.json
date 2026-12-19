@@ -1,0 +1,190 @@
+{
+  "date_a": "2026-12-17",
+  "date_b": "2026-12-18",
+  "interval_days": 1,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 136.020004,
+      "price_b": 136.619995,
+      "interval_change": 0.004411049715893123,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 58.689999,
+      "price_b": 60.049999,
+      "interval_change": 0.023172602200930426,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 48.950001,
+      "price_b": 52.310001,
+      "interval_change": 0.06864146948638461,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 30.09,
+      "price_b": 30.290001,
+      "interval_change": 0.006646759720837503,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 339.190002,
+      "price_b": 333.98999,
+      "interval_change": -0.015330675931892634,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 80.580002,
+      "price_b": 80.339996,
+      "interval_change": -0.0029784809387320976,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 30.34,
+      "price_b": 30.49,
+      "interval_change": 0.004943968358602557,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 719.140015,
+      "price_b": 727.390015,
+      "interval_change": 0.011472035803764769,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 667.390015,
+      "price_b": 677.900024,
+      "interval_change": 0.01574792664526159,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-17",
+      "date_b": "2026-12-18",
+      "price_a": 264.920013,
+      "price_b": 266.809998,
+      "interval_change": 0.007134172230317759,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-17",
+    "date_b": "2026-12-18",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=0, b=503"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-17",
+    "date_b": "2026-12-18",
+    "events": {
+      "entered_stable_winner_1m": [],
+      "exited_stable_winner_1m": [],
+      "entered_stable_winner_3m": [
+        "ABI.BR",
+        "INGA.AS"
+      ],
+      "exited_stable_winner_3m": [
+        "PKO.WA"
+      ],
+      "entered_quality_dip_1m": [],
+      "exited_quality_dip_1m": [],
+      "entered_quality_dip_3m": [
+        "PKO.WA"
+      ],
+      "exited_quality_dip_3m": [
+        "ABI.BR",
+        "INGA.AS"
+      ],
+      "entered_faded_bounce_1m": [],
+      "exited_faded_bounce_1m": [],
+      "entered_faded_bounce_3m": [
+        "R3NK.DE"
+      ],
+      "exited_faded_bounce_3m": [
+        "BZU.MI",
+        "CVC.AS",
+        "RMS.PA"
+      ]
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-17",
+    "date_b": "2026-12-18",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-19T09:09:53.764198+00:00"
+}
