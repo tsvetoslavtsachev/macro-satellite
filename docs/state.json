@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T19:48:05+00:00",
+  "generated_at": "2026-12-20T09:55:37+00:00",
   "week": {
     "label": "2026-W51",
     "start": "2026-12-14",
@@ -61,7 +61,7 @@
     }
   },
   "data_health": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-20",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -70,7 +70,7 @@
       "etf_prices": {
         "table": "etf_prices",
         "as_of": "2026-12-18",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 66096,
         "status": "live"
@@ -78,7 +78,7 @@
       "sp500_rotation": {
         "table": "rotation_us",
         "as_of": "2026-12-18",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 64781,
         "status": "live"
@@ -86,7 +86,7 @@
       "stoxx600_rotation": {
         "table": "rotation_eu",
         "as_of": "2026-12-18",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 14,
         "rows": 76251,
         "status": "live"
@@ -94,7 +94,7 @@
       "cot_monitor": {
         "table": "cot_positioning",
         "as_of": "2026-12-16",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 17,
         "rows": 1178,
         "status": "live"
@@ -102,39 +102,39 @@
       "vrm": {
         "table": "vrm",
         "as_of": "2026-12-18",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 10,
         "rows": 26,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-20",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 109949,
+        "rows": 110451,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-20",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 136201,
+        "rows": 136806,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-20",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 114181,
+        "rows": 114684,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 0,
+        "days_stale": 1,
         "stale_tolerable_days": 7,
         "rows": 40,
         "status": "live"
@@ -142,7 +142,7 @@
       "eu_macro_state": {
         "table": "eu_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 0,
+        "days_stale": 1,
         "stale_tolerable_days": 7,
         "rows": 38,
         "status": "live"
@@ -150,7 +150,7 @@
       "cn_macro_state": {
         "table": "cn_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 0,
+        "days_stale": 1,
         "stale_tolerable_days": 7,
         "rows": 52,
         "status": "live"
@@ -158,7 +158,7 @@
       "jp_macro_state": {
         "table": "jp_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 0,
+        "days_stale": 1,
         "stale_tolerable_days": 7,
         "rows": 38,
         "status": "live"
@@ -166,7 +166,7 @@
       "bg_macro_state": {
         "table": "bg_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 0,
+        "days_stale": 1,
         "stale_tolerable_days": 7,
         "rows": 30,
         "status": "live"
@@ -1111,11 +1111,11 @@
         "label_bg": "Младежка безработица (16-24 г., %)",
         "lens": "labor",
         "peer_group": "unemployment",
-        "occurrences": 10,
+        "occurrences": 11,
         "mean_abs_z": 2.225,
         "max_abs_z": 2.225,
         "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-14T00:00:00",
+        "last_date": "2026-12-19T00:00:00",
         "new_extreme": true
       },
       {
