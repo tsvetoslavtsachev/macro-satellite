@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T10:59:53+00:00",
+  "generated_at": "2026-12-23T11:09:52+00:00",
   "week": {
     "label": "2026-W52",
     "start": "2026-12-21",
@@ -61,40 +61,40 @@
     }
   },
   "data_health": {
-    "checked_at": "2026-12-22",
-    "n_live": 12,
-    "n_stale": 1,
+    "checked_at": "2026-12-23",
+    "n_live": 13,
+    "n_stale": 0,
     "n_missing": 0,
-    "any_dead": true,
+    "any_dead": false,
     "sources": {
       "etf_prices": {
         "table": "etf_prices",
         "as_of": "2026-12-21",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 66143,
         "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-12-18",
-        "days_stale": 4,
+        "as_of": "2026-12-21",
+        "days_stale": 2,
         "stale_tolerable_days": 3,
-        "rows": 64781,
-        "status": "stale"
+        "rows": 65284,
+        "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "days_stale": 1,
         "stale_tolerable_days": 14,
-        "rows": 76844,
+        "rows": 77437,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
         "as_of": "2026-12-16",
-        "days_stale": 6,
+        "days_stale": 7,
         "stale_tolerable_days": 17,
         "rows": 1178,
         "status": "live"
@@ -102,39 +102,39 @@
       "vrm": {
         "table": "vrm",
         "as_of": "2026-12-18",
-        "days_stale": 4,
+        "days_stale": 5,
         "stale_tolerable_days": 10,
         "rows": 26,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 111455,
+        "rows": 111957,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 138016,
+        "rows": 138621,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 115690,
+        "rows": 116193,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 7,
         "rows": 40,
         "status": "live"
@@ -142,7 +142,7 @@
       "eu_macro_state": {
         "table": "eu_macro_state",
         "as_of": "2026-12-19",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 7,
         "rows": 38,
         "status": "live"
@@ -150,7 +150,7 @@
       "cn_macro_state": {
         "table": "cn_macro_state",
         "as_of": "2026-12-21",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 7,
         "rows": 53,
         "status": "live"
@@ -158,7 +158,7 @@
       "jp_macro_state": {
         "table": "jp_macro_state",
         "as_of": "2026-12-21",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 7,
         "rows": 39,
         "status": "live"
@@ -166,7 +166,7 @@
       "bg_macro_state": {
         "table": "bg_macro_state",
         "as_of": "2026-12-21",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 7,
         "rows": 31,
         "status": "live"
