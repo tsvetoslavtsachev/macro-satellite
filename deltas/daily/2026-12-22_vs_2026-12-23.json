@@ -1,0 +1,268 @@
+{
+  "date_a": "2026-12-22",
+  "date_b": "2026-12-23",
+  "interval_days": 1,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 142.589996,
+      "price_b": 137.470001,
+      "interval_change": -0.03590711230541033,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 61.450001,
+      "price_b": 61.540001,
+      "interval_change": 0.0014646053463855946,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 54.900002,
+      "price_b": 56.889999,
+      "interval_change": 0.03624766716766237,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 30.030001,
+      "price_b": 30.530001,
+      "interval_change": 0.016650016095570486,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 329.679993,
+      "price_b": 331.309998,
+      "interval_change": 0.004944203575010242,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 79.879997,
+      "price_b": 79.889999,
+      "interval_change": 0.00012521282393129773,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 29.68,
+      "price_b": 29.75,
+      "interval_change": 0.002358490566037652,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 728.700012,
+      "price_b": 734.440002,
+      "interval_change": 0.007877027453651264,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 669.190002,
+      "price_b": 677.26001,
+      "interval_change": 0.012059367258747455,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-22",
+      "date_b": "2026-12-23",
+      "price_a": 265.579987,
+      "price_b": 266.769989,
+      "interval_change": 0.004480766843323991,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-22",
+    "date_b": "2026-12-23",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=0, b=0"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-22",
+    "date_b": "2026-12-23",
+    "events": {
+      "entered_stable_winner_1m": [
+        "AALB.AS",
+        "BGEO.L",
+        "BIRG.IR",
+        "BLND.L",
+        "DPLM.L",
+        "GAW.L",
+        "IHG.L",
+        "MT.AS",
+        "RBI.VI",
+        "SPM.MI",
+        "STMMI.MI",
+        "ZEG.L"
+      ],
+      "exited_stable_winner_1m": [
+        "BFT.WA",
+        "TIT.MI"
+      ],
+      "entered_stable_winner_3m": [
+        "AALB.AS",
+        "FORTUM.HE",
+        "HUBN.SW",
+        "SPM.MI",
+        "ZEG.L"
+      ],
+      "exited_stable_winner_3m": [
+        "ABI.BR",
+        "DPLM.L",
+        "JYSK.CO",
+        "MAERSK-B.CO",
+        "PKO.WA",
+        "TIT.MI"
+      ],
+      "entered_quality_dip_1m": [
+        "BFT.WA",
+        "TIT.MI"
+      ],
+      "exited_quality_dip_1m": [
+        "AALB.AS",
+        "BGEO.L",
+        "BIRG.IR",
+        "BLND.L",
+        "DPLM.L",
+        "GAW.L",
+        "IHG.L",
+        "MT.AS",
+        "PKN.WA",
+        "RBI.VI",
+        "SPM.MI",
+        "STMMI.MI",
+        "ZEG.L"
+      ],
+      "entered_quality_dip_3m": [
+        "ABI.BR",
+        "DPLM.L",
+        "JYSK.CO",
+        "MAERSK-B.CO",
+        "PKO.WA",
+        "TIT.MI"
+      ],
+      "exited_quality_dip_3m": [
+        "AALB.AS",
+        "FORTUM.HE",
+        "HUBN.SW",
+        "PKN.WA",
+        "SPM.MI",
+        "ZEG.L"
+      ],
+      "entered_faded_bounce_1m": [
+        "AAK.ST",
+        "AMBU-B.CO",
+        "BTRW.L",
+        "EVD.DE",
+        "INW.MI",
+        "LIGHT.AS",
+        "LSEG.L",
+        "REL.L",
+        "RNO.PA",
+        "TOM.OL",
+        "VTY.L",
+        "WIE.VI"
+      ],
+      "exited_faded_bounce_1m": [
+        "BIM.PA",
+        "BOL.PA",
+        "COLO-B.CO",
+        "ENT.L",
+        "GBF.DE",
+        "GRF.MC",
+        "HAG.DE",
+        "KGX.DE",
+        "PRX.AS",
+        "SCA-B.ST",
+        "TLX.DE",
+        "VEND.OL"
+      ],
+      "entered_faded_bounce_3m": [
+        "RMS.PA",
+        "ZEAL.CO"
+      ],
+      "exited_faded_bounce_3m": [
+        "HEI.DE",
+        "MRO.L",
+        "RHM.DE",
+        "TLX.DE"
+      ]
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-22",
+    "date_b": "2026-12-23",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-24T11:10:52.135559+00:00"
+}

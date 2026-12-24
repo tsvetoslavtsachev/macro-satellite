@@ -4,7 +4,7 @@
   "mandate": "INIT-22 E1b external citizens (organism/MANDATE-E1B-external-citizens.md)",
   "scope": "12 external-citizen organs carded into E1 schema v1. INTERNAL satellite file; the public organism.json is NOT touched.",
   "reading_convention": "reading=null on EVERY external card (E1 s3): none carries a pre-existing confirm/diverge logic, so a reading would be a new classification. The macro-regime card exposes the VRM<->macro-table values side by side but computes NO verdict -- that divergence is E4 territory (mandate item 2).",
-  "reference_date": "2026-12-23",
+  "reference_date": "2026-12-24",
   "n_cards": 12,
   "n_unavailable": 1,
   "unavailable": [
@@ -77,7 +77,7 @@
         "n_indicators": 10,
         "indicators": {
           "HY-spread": {
-            "value": 3.57,
+            "value": 3.58,
             "zone": "alarm",
             "trend": "up"
           },
@@ -92,17 +92,17 @@
             "trend": "flat"
           },
           "VIX": {
-            "value": 17.35,
+            "value": 15.68,
             "zone": "base",
             "trend": "down"
           },
           "10Y breakeven": {
-            "value": 2.16,
+            "value": 2.17,
             "zone": "base",
             "trend": "flat"
           },
           "MOVE": {
-            "value": 86.89,
+            "value": 85.05,
             "zone": "base",
             "trend": "down"
           },
@@ -122,7 +122,7 @@
             "trend": "flat"
           },
           "VUG/VTV": {
-            "value": 0.3763,
+            "value": 0.3729,
             "zone": "base",
             "trend": "up"
           }
@@ -157,7 +157,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "treasury-funding-radar/funding_state.json",
       "schema_version": "v1"
     },
@@ -190,39 +190,39 @@
         "n_series": 7,
         "series": {
           "oil_brent_close": {
-            "value": 90.02,
-            "as_of": "2026-12-18"
+            "value": 90.73,
+            "as_of": "2026-12-23"
           },
           "oil_brent_m1_m2": {
-            "value": 2.22,
-            "as_of": "2026-12-18"
+            "value": 2.18,
+            "as_of": "2026-12-23"
           },
           "oil_brent_wti_spread": {
-            "value": 8.77,
-            "as_of": "2026-12-18"
+            "value": 9.29,
+            "as_of": "2026-12-23"
           },
           "oil_cot_wti_mm_pctile": {
-            "value": 1.8,
-            "as_of": "2026-12-16"
+            "value": 2.5,
+            "as_of": "2026-12-21"
           },
           "oil_eia_crude_deviation": {
-            "value": -0.08,
-            "as_of": "2026-12-11"
+            "value": 2.99,
+            "as_of": "2026-12-18"
           },
           "oil_hormuz_transit_pct": {
-            "value": 4.6,
-            "as_of": "2026-12-11"
+            "value": 1.2,
+            "as_of": "2026-12-18"
           },
           "oil_wti_close": {
-            "value": 81.25,
-            "as_of": "2026-12-18"
+            "value": 81.44,
+            "as_of": "2026-12-23"
           }
         },
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-23",
       "source": "data-core canonical oil_*.json (6 series)",
       "schema_version": "v1"
     },
@@ -252,13 +252,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 502,
-        "n_snapshots": 223,
+        "n_snapshots": 224,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "satellite DuckDB sp500_momentum",
       "schema_version": "v1"
     },
@@ -266,18 +266,18 @@
       "organ_id": "momentum-stoxx",
       "floor": "stocks",
       "taxonomy_layer": "belt",
-      "measures": "Моментум ранг (STOXX600) -- per-акция momentum_score; 605 имена в последната снимка.",
+      "measures": "Моментум ранг (STOXX600) -- per-акция momentum_score; 600 имена в последната снимка.",
       "cadence": "daily",
       "horizon": "1-3м",
       "state": {
-        "n_names_latest": 605,
-        "n_snapshots": 236,
+        "n_names_latest": 600,
+        "n_snapshots": 237,
         "score_field": "momentum_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "satellite DuckDB stoxx600_momentum",
       "schema_version": "v1"
     },
@@ -309,13 +309,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 593,
-        "n_snapshots": 131,
+        "n_snapshots": 132,
         "score_field": "current_rank/quadrant",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "satellite DuckDB rotation_eu",
       "schema_version": "v1"
     },
@@ -328,13 +328,13 @@
       "horizon": "1-3м",
       "state": {
         "n_names_latest": 503,
-        "n_snapshots": 231,
+        "n_snapshots": 232,
         "score_field": "composite_score",
         "stale": false
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "satellite DuckDB stock_selection",
       "schema_version": "v1"
     },
@@ -359,7 +359,7 @@
       },
       "reading": null,
       "epistemic_label": "context",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "macro-satellite docs/state.json (self)",
       "schema_version": "v1"
     }
