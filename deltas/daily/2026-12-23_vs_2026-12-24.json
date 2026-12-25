@@ -1,0 +1,165 @@
+{
+  "date_a": "2026-12-23",
+  "date_b": "2026-12-24",
+  "interval_days": 1,
+  "etf_changes": [
+    {
+      "symbol": "USO",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 137.470001,
+      "price_b": 136.020004,
+      "interval_change": -0.01054773397433817,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "XLE",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 61.540001,
+      "price_b": 62.080002,
+      "interval_change": 0.008774796737491153,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "DFEN",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 56.889999,
+      "price_b": 58.25,
+      "interval_change": 0.023905801088166534,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "URA",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 30.530001,
+      "price_b": 30.709999,
+      "interval_change": 0.005895774454773184,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 331.309998,
+      "price_b": 332.440002,
+      "interval_change": 0.003410715060883751,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 79.889999,
+      "price_b": 79.669998,
+      "interval_change": -0.0027537990080584995,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 29.75,
+      "price_b": 29.68,
+      "interval_change": -0.0023529411764705577,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 734.440002,
+      "price_b": 740.22998,
+      "interval_change": 0.007883527564175319,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 677.26001,
+      "price_b": 680.840027,
+      "interval_change": 0.005286030397690267,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "date_a": "2026-12-23",
+      "date_b": "2026-12-24",
+      "price_a": 266.769989,
+      "price_b": 268.070007,
+      "interval_change": 0.004873179344022649,
+      "sources": [
+        "data-core",
+        "data-core"
+      ]
+    }
+  ],
+  "rotation_us": {
+    "universe": "us",
+    "date_a": "2026-12-23",
+    "date_b": "2026-12-24",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=503, b=0"
+      ]
+    }
+  },
+  "rotation_eu": {
+    "universe": "eu",
+    "date_a": "2026-12-23",
+    "date_b": "2026-12-24",
+    "events": {
+      "_warning": [
+        "empty snapshot: a=593, b=0"
+      ]
+    }
+  },
+  "vrm_shift": {
+    "date_a": "2026-12-23",
+    "date_b": "2026-12-24",
+    "regime_a": null,
+    "regime_b": null,
+    "regime_changed": false,
+    "ks_status_a": null,
+    "ks_status_b": null,
+    "ks_status_changed": false,
+    "alignment_a": null,
+    "alignment_b": null,
+    "alignment_delta": null,
+    "gms_a": null,
+    "gms_b": null,
+    "gms_delta": null,
+    "found_both": false
+  },
+  "generated_at": "2026-12-25T11:19:53.559981+00:00"
+}
