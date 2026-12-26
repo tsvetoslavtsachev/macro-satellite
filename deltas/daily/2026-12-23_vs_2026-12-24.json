@@ -203,48 +203,43 @@
     "date_b": "2026-12-24",
     "events": {
       "entered_stable_winner_1m": [
-        "ABN.AS",
-        "ASML.AS",
         "BBY.L"
       ],
       "exited_stable_winner_1m": [
         "AALB.AS",
+        "BIRG.IR",
         "BMPS.MI",
         "DPLM.L",
-        "MT.AS",
         "PRY.MI",
         "RBI.VI",
         "RWE.DE"
       ],
-      "entered_stable_winner_3m": [
-        "ASML.AS",
-        "SGRO.L"
+      "entered_stable_winner_3m": [],
+      "exited_stable_winner_3m": [
+        "ABN.AS"
       ],
-      "exited_stable_winner_3m": [],
       "entered_quality_dip_1m": [
         "AALB.AS",
+        "BIRG.IR",
         "BMPS.MI",
         "DPLM.L",
-        "MT.AS",
         "PRY.MI",
         "RBI.VI",
         "RWE.DE"
       ],
       "exited_quality_dip_1m": [
-        "ABN.AS",
-        "ASML.AS",
         "BBY.L",
         "VOE.VI"
       ],
-      "entered_quality_dip_3m": [],
+      "entered_quality_dip_3m": [
+        "ABN.AS"
+      ],
       "exited_quality_dip_3m": [
-        "ASML.AS",
-        "SGRO.L",
         "VOE.VI"
       ],
       "entered_faded_bounce_1m": [
-        "DSY.PA",
         "EXPN.L",
+        "NEXI.MI",
         "PNN.L",
         "PRU.L",
         "SCA-B.ST"
@@ -254,7 +249,6 @@
         "BTRW.L"
       ],
       "entered_faded_bounce_3m": [
-        "CNA.L",
         "HEI.DE",
         "SGO.PA",
         "VEND.OL"
@@ -281,5 +275,5 @@
     "gms_delta": null,
     "found_both": false
   },
-  "generated_at": "2026-12-26T06:23:49.069844+00:00"
+  "generated_at": "2026-12-26T20:06:32.231673+00:00"
 }
