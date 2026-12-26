@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T11:19:54+00:00",
+  "generated_at": "2026-12-26T06:23:50+00:00",
   "week": {
     "label": "2026-W52",
     "start": "2026-12-21",
@@ -8,30 +8,30 @@
   },
   "regimes": {
     "vrm": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-25",
       "regime": "REFLATION",
       "ks_status": "active",
-      "alignment_score": 2.0,
+      "alignment_score": 3.0,
       "gms_score": 0.0,
       "gms_max": 8,
       "gms_tier": "LOW"
     },
     "us_macro": {
-      "as_of": "2026-12-19T00:00:00",
+      "as_of": "2026-12-26T00:00:00",
       "regime_key": "transition",
       "regime_label_bg": "Преходно / смесено",
       "primary_driver": "none",
       "lens_scores": {
-        "labor": 45.7,
-        "growth": 43.9,
-        "inflation": 41.6,
-        "liquidity": 34.3,
-        "external": 18.2
+        "labor": 46.0,
+        "growth": 43.3,
+        "inflation": 41.2,
+        "liquidity": 36.4,
+        "external": 18.0
       },
       "cross_lens_divergences_count": 6
     },
     "eu_macro": {
-      "as_of": "2026-12-19T00:00:00",
+      "as_of": "2026-12-26T00:00:00",
       "regime_key": "disinflation_cooling",
       "regime_label_bg": "Дезинфлация и охлаждане",
       "primary_driver": "stagflation_test",
@@ -45,7 +45,7 @@
       "cross_lens_divergences_count": 7
     },
     "cn_macro": {
-      "as_of": "2026-12-21T00:00:00",
+      "as_of": "2026-12-26T00:00:00",
       "regime_key": "deteriorating",
       "regime_label_bg": "ВЛОШАВАЩ СЕ",
       "primary_driver": null,
@@ -54,14 +54,14 @@
         "inflation": 47.0,
         "labor": 56.3,
         "credit": 43.5,
-        "property": 22.2
+        "property": 22.9
       },
       "cross_lens_divergences_count": 3,
-      "composite_score": 40.2
+      "composite_score": 40.3
     }
   },
   "data_health": {
-    "checked_at": "2026-12-25",
+    "checked_at": "2026-12-26",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -70,105 +70,105 @@
       "etf_prices": {
         "table": "etf_prices",
         "as_of": "2026-12-24",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 66284,
         "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "days_stale": 2,
         "stale_tolerable_days": 3,
-        "rows": 65787,
+        "rows": 66290,
         "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "days_stale": 2,
         "stale_tolerable_days": 14,
-        "rows": 78030,
+        "rows": 78623,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
-        "as_of": "2026-12-16",
-        "days_stale": 9,
+        "as_of": "2026-12-21",
+        "days_stale": 5,
         "stale_tolerable_days": 17,
-        "rows": 1178,
+        "rows": 1216,
         "status": "live"
       },
       "vrm": {
         "table": "vrm",
-        "as_of": "2026-12-18",
-        "days_stale": 7,
+        "as_of": "2026-12-25",
+        "days_stale": 1,
         "stale_tolerable_days": 10,
-        "rows": 26,
+        "rows": 27,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 112961,
+        "rows": 113464,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 139821,
+        "rows": 140421,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 117199,
+        "rows": 117702,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
-        "as_of": "2026-12-19",
-        "days_stale": 6,
+        "as_of": "2026-12-26",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 40,
+        "rows": 41,
         "status": "live"
       },
       "eu_macro_state": {
         "table": "eu_macro_state",
-        "as_of": "2026-12-19",
-        "days_stale": 6,
-        "stale_tolerable_days": 7,
-        "rows": 38,
-        "status": "live"
-      },
-      "cn_macro_state": {
-        "table": "cn_macro_state",
-        "as_of": "2026-12-21",
-        "days_stale": 4,
-        "stale_tolerable_days": 7,
-        "rows": 53,
-        "status": "live"
-      },
-      "jp_macro_state": {
-        "table": "jp_macro_state",
-        "as_of": "2026-12-21",
-        "days_stale": 4,
+        "as_of": "2026-12-26",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
         "rows": 39,
         "status": "live"
       },
+      "cn_macro_state": {
+        "table": "cn_macro_state",
+        "as_of": "2026-12-26",
+        "days_stale": 0,
+        "stale_tolerable_days": 7,
+        "rows": 54,
+        "status": "live"
+      },
+      "jp_macro_state": {
+        "table": "jp_macro_state",
+        "as_of": "2026-12-26",
+        "days_stale": 0,
+        "stale_tolerable_days": 7,
+        "rows": 40,
+        "status": "live"
+      },
       "bg_macro_state": {
         "table": "bg_macro_state",
-        "as_of": "2026-12-21",
-        "days_stale": 4,
+        "as_of": "2026-12-26",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 31,
+        "rows": 32,
         "status": "live"
       }
     }
@@ -861,15 +861,27 @@
   "persistent_anomalies": {
     "us": [
       {
+        "code": "BOPGSTB",
+        "label_bg": "Търговско салдо, стоки и услуги (млрд. $)",
+        "lens": "external",
+        "peer_group": "external_trade",
+        "occurrences": 6,
+        "mean_abs_z": 2.719,
+        "max_abs_z": 2.954,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
+        "new_extreme": false
+      },
+      {
         "code": "PPIFIS",
         "label_bg": "PPI — Final Demand (производствени цени)",
         "lens": "inflation",
         "peer_group": "headline_measures",
-        "occurrences": 8,
-        "mean_abs_z": 2.475,
+        "occurrences": 6,
+        "mean_abs_z": 2.364,
         "max_abs_z": 2.541,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": false
       },
       {
@@ -877,11 +889,11 @@
         "label_bg": "Labor share — нефермерски бизнес",
         "lens": "labor",
         "peer_group": "labor_share",
-        "occurrences": 8,
-        "mean_abs_z": 2.143,
+        "occurrences": 6,
+        "mean_abs_z": 2.193,
         "max_abs_z": 2.249,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
@@ -889,22 +901,34 @@
         "label_bg": "S&P Global US Composite PMI",
         "lens": "growth",
         "peer_group": "diffusion_indices",
-        "occurrences": 7,
+        "occurrences": 4,
         "mean_abs_z": 2.602,
         "max_abs_z": 2.602,
-        "first_date": "2026-11-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
         "last_date": "2026-12-12T00:00:00",
         "new_extreme": true
+      },
+      {
+        "code": "HY_OAS",
+        "label_bg": "High Yield спред (HY OAS)",
+        "lens": "liquidity",
+        "peer_group": "credit_spreads",
+        "occurrences": 4,
+        "mean_abs_z": 2.256,
+        "max_abs_z": 2.409,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-19T00:00:00",
+        "new_extreme": false
       },
       {
         "code": "US_PMI_SVCS",
         "label_bg": "S&P Global US Services PMI",
         "lens": "growth",
         "peer_group": "diffusion_indices",
-        "occurrences": 7,
+        "occurrences": 4,
         "mean_abs_z": 2.094,
         "max_abs_z": 2.094,
-        "first_date": "2026-11-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
         "last_date": "2026-12-12T00:00:00",
         "new_extreme": true
       },
@@ -913,48 +937,36 @@
         "label_bg": "S&P Global US Manufacturing PMI",
         "lens": "growth",
         "peer_group": "diffusion_indices",
-        "occurrences": 7,
+        "occurrences": 4,
         "mean_abs_z": 2.068,
         "max_abs_z": 2.068,
-        "first_date": "2026-11-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
         "last_date": "2026-12-12T00:00:00",
         "new_extreme": true
-      },
-      {
-        "code": "BOPGSTB",
-        "label_bg": "Търговско салдо, стоки и услуги (млрд. $)",
-        "lens": "external",
-        "peer_group": "external_trade",
-        "occurrences": 5,
-        "mean_abs_z": 2.672,
-        "max_abs_z": 2.954,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
-        "new_extreme": false
-      },
-      {
-        "code": "HY_OAS",
-        "label_bg": "High Yield спред (HY OAS)",
-        "lens": "liquidity",
-        "peer_group": "credit_spreads",
-        "occurrences": 5,
-        "mean_abs_z": 2.28,
-        "max_abs_z": 2.409,
-        "first_date": "2026-11-23T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
-        "new_extreme": false
       },
       {
         "code": "ICSA",
         "label_bg": "Нови молби за помощи (седмично)",
         "lens": "labor",
         "peer_group": "claims",
-        "occurrences": 2,
+        "occurrences": 3,
         "mean_abs_z": 2.148,
         "max_abs_z": 2.148,
         "first_date": "2026-12-05T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
+      },
+      {
+        "code": "COMPUTSA",
+        "label_bg": "Завършени жилища (SAAR)",
+        "lens": "growth",
+        "peer_group": "housing_supply",
+        "occurrences": 2,
+        "mean_abs_z": 2.468,
+        "max_abs_z": 2.468,
+        "first_date": "2026-12-19T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
+        "new_extreme": false
       }
     ],
     "eu": [
@@ -963,11 +975,11 @@
         "label_bg": "OAT-Bund spread (FR-DE 10Y, pp)",
         "lens": "credit",
         "peer_group": "sovereign_spreads",
-        "occurrences": 7,
-        "mean_abs_z": 5.188,
+        "occurrences": 5,
+        "mean_abs_z": 5.204,
         "max_abs_z": 5.225,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
@@ -975,11 +987,23 @@
         "label_bg": "Bund 2Y benchmark yield",
         "lens": "credit",
         "peer_group": "sovereign_yields",
-        "occurrences": 7,
-        "mean_abs_z": 5.08,
+        "occurrences": 5,
+        "mean_abs_z": 4.966,
         "max_abs_z": 5.211,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
+        "new_extreme": false
+      },
+      {
+        "code": "EA_TRADE_BALANCE",
+        "label_bg": "Търговски баланс (стоки, извън-ЕА, M€, SCA)",
+        "lens": "external",
+        "peer_group": "external_balance",
+        "occurrences": 5,
+        "mean_abs_z": 2.707,
+        "max_abs_z": 3.284,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": false
       },
       {
@@ -987,35 +1011,23 @@
         "label_bg": "France 10Y government bond yield",
         "lens": "credit",
         "peer_group": "sovereign_yields",
-        "occurrences": 7,
-        "mean_abs_z": 2.666,
+        "occurrences": 5,
+        "mean_abs_z": 2.631,
         "max_abs_z": 2.698,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
-      },
-      {
-        "code": "EA_TRADE_BALANCE",
-        "label_bg": "Търговски баланс (стоки, извън-ЕА, M€, SCA)",
-        "lens": "external",
-        "peer_group": "external_balance",
-        "occurrences": 7,
-        "mean_abs_z": 2.459,
-        "max_abs_z": 3.284,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
-        "new_extreme": false
       },
       {
         "code": "EA_SELLING_PRICE_EXP",
         "label_bg": "Очаквания за продажни цени (промишленост, 3m напред)",
         "lens": "inflation",
         "peer_group": "sentiment",
-        "occurrences": 7,
-        "mean_abs_z": 2.204,
-        "max_abs_z": 2.282,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "occurrences": 5,
+        "mean_abs_z": 2.145,
+        "max_abs_z": 2.145,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": false
       },
       {
@@ -1023,47 +1035,23 @@
         "label_bg": "Заетост — брой наети (нац. сметки, EA-20, хил. лица)",
         "lens": "labor",
         "peer_group": "employment",
-        "occurrences": 7,
-        "mean_abs_z": 2.121,
-        "max_abs_z": 2.144,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
-        "new_extreme": true
-      },
-      {
-        "code": "DE_10Y",
-        "label_bg": "Germany 10Y Bund yield (Maastricht measure)",
-        "lens": "credit",
-        "peer_group": "sovereign_yields",
         "occurrences": 5,
-        "mean_abs_z": 2.056,
-        "max_abs_z": 2.056,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-12-05T00:00:00",
-        "new_extreme": false
-      },
-      {
-        "code": "EA_HICP_ENERGY",
-        "label_bg": "HICP енергия, YoY",
-        "lens": "inflation",
-        "peer_group": "headline_measures",
-        "occurrences": 4,
-        "mean_abs_z": 2.186,
-        "max_abs_z": 2.186,
-        "first_date": "2026-11-21T00:00:00",
-        "last_date": "2026-11-28T00:00:00",
-        "new_extreme": false
+        "mean_abs_z": 2.096,
+        "max_abs_z": 2.144,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
+        "new_extreme": true
       },
       {
         "code": "EA_GOV_INTEREST",
         "label_bg": "Лихвени плащания на държавата (% от БВП)",
         "lens": "fiscal",
         "peer_group": "fiscal",
-        "occurrences": 4,
+        "occurrences": 5,
         "mean_abs_z": 2.023,
         "max_abs_z": 2.023,
         "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
@@ -1071,11 +1059,23 @@
         "label_bg": "Импортни цени — енергия (индекс 2021=100)",
         "lens": "external",
         "peer_group": "input_costs",
-        "occurrences": 3,
+        "occurrences": 4,
         "mean_abs_z": 2.001,
         "max_abs_z": 2.001,
         "first_date": "2026-12-05T00:00:00",
-        "last_date": "2026-12-19T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
+        "new_extreme": false
+      },
+      {
+        "code": "DE_10Y",
+        "label_bg": "Germany 10Y Bund yield (Maastricht measure)",
+        "lens": "credit",
+        "peer_group": "sovereign_yields",
+        "occurrences": 2,
+        "mean_abs_z": 2.056,
+        "max_abs_z": 2.056,
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-05T00:00:00",
         "new_extreme": false
       }
     ],
@@ -1085,11 +1085,11 @@
         "label_bg": "1-годишен Loan Prime Rate (PBoC)",
         "lens": "credit",
         "peer_group": "rates",
-        "occurrences": 10,
+        "occurrences": 9,
         "mean_abs_z": 2.526,
         "max_abs_z": 2.527,
-        "first_date": "2026-11-23T00:00:00",
-        "last_date": "2026-12-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
@@ -1097,11 +1097,11 @@
         "label_bg": "Младежка безработица (16-24 г., %)",
         "lens": "labor",
         "peer_group": "unemployment",
-        "occurrences": 10,
+        "occurrences": 9,
         "mean_abs_z": 2.225,
         "max_abs_z": 2.225,
-        "first_date": "2026-11-23T00:00:00",
-        "last_date": "2026-12-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
@@ -1112,8 +1112,8 @@
         "occurrences": 9,
         "mean_abs_z": 2.154,
         "max_abs_z": 2.154,
-        "first_date": "2026-11-26T00:00:00",
-        "last_date": "2026-12-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": false
       },
       {
@@ -1122,10 +1122,10 @@
         "lens": "property",
         "peer_group": "investment",
         "occurrences": 9,
-        "mean_abs_z": 2.071,
+        "mean_abs_z": 2.072,
         "max_abs_z": 2.077,
-        "first_date": "2026-11-26T00:00:00",
-        "last_date": "2026-12-21T00:00:00",
+        "first_date": "2026-11-28T00:00:00",
+        "last_date": "2026-12-26T00:00:00",
         "new_extreme": true
       },
       {
