@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T12:48:07+00:00",
+  "generated_at": "2026-12-29T12:00:03+00:00",
   "week": {
     "label": "2026-W53",
     "start": "2026-12-28",
@@ -45,7 +45,7 @@
       "cross_lens_divergences_count": 7
     },
     "cn_macro": {
-      "as_of": "2026-12-26T00:00:00",
+      "as_of": "2026-12-28T00:00:00",
       "regime_key": "deteriorating",
       "regime_label_bg": "ВЛОШАВАЩ СЕ",
       "primary_driver": null,
@@ -61,40 +61,40 @@
     }
   },
   "data_health": {
-    "checked_at": "2026-12-28",
-    "n_live": 11,
-    "n_stale": 2,
+    "checked_at": "2026-12-29",
+    "n_live": 12,
+    "n_stale": 1,
     "n_missing": 0,
     "any_dead": true,
     "sources": {
       "etf_prices": {
         "table": "etf_prices",
-        "as_of": "2026-12-24",
-        "days_stale": 4,
+        "as_of": "2026-12-28",
+        "days_stale": 1,
         "stale_tolerable_days": 3,
-        "rows": 66284,
-        "status": "stale"
+        "rows": 66331,
+        "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
         "as_of": "2026-12-24",
-        "days_stale": 4,
+        "days_stale": 5,
         "stale_tolerable_days": 3,
         "rows": 66290,
         "status": "stale"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-24",
-        "days_stale": 4,
+        "as_of": "2026-12-28",
+        "days_stale": 1,
         "stale_tolerable_days": 14,
-        "rows": 78623,
+        "rows": 79216,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
         "as_of": "2026-12-21",
-        "days_stale": 7,
+        "days_stale": 8,
         "stale_tolerable_days": 17,
         "rows": 1216,
         "status": "live"
@@ -102,39 +102,39 @@
       "vrm": {
         "table": "vrm",
         "as_of": "2026-12-25",
-        "days_stale": 3,
+        "days_stale": 4,
         "stale_tolerable_days": 10,
         "rows": 27,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 114470,
+        "rows": 114973,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 141621,
+        "rows": 142221,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 118708,
+        "rows": 119211,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
         "as_of": "2026-12-26",
-        "days_stale": 2,
+        "days_stale": 3,
         "stale_tolerable_days": 7,
         "rows": 41,
         "status": "live"
@@ -142,33 +142,33 @@
       "eu_macro_state": {
         "table": "eu_macro_state",
         "as_of": "2026-12-26",
-        "days_stale": 2,
+        "days_stale": 3,
         "stale_tolerable_days": 7,
         "rows": 39,
         "status": "live"
       },
       "cn_macro_state": {
         "table": "cn_macro_state",
-        "as_of": "2026-12-26",
-        "days_stale": 2,
+        "as_of": "2026-12-28",
+        "days_stale": 1,
         "stale_tolerable_days": 7,
-        "rows": 54,
+        "rows": 55,
         "status": "live"
       },
       "jp_macro_state": {
         "table": "jp_macro_state",
-        "as_of": "2026-12-26",
-        "days_stale": 2,
+        "as_of": "2026-12-28",
+        "days_stale": 1,
         "stale_tolerable_days": 7,
-        "rows": 40,
+        "rows": 41,
         "status": "live"
       },
       "bg_macro_state": {
         "table": "bg_macro_state",
-        "as_of": "2026-12-26",
-        "days_stale": 2,
+        "as_of": "2026-12-28",
+        "days_stale": 1,
         "stale_tolerable_days": 7,
-        "rows": 32,
+        "rows": 33,
         "status": "live"
       }
     }
@@ -182,7 +182,7 @@
       "description": "S&P 500 нормално нагоре, но реалните потоци казват: енергия+ , отбрана-, инфлационни хеджове-, долар+. Класически 7-15 май 2026 pattern.",
       "end_date": "2027-01-03",
       "window_days": 8,
-      "n_matched": 0,
+      "n_matched": 1,
       "n_total": 5,
       "triggered": false,
       "conditions": [
@@ -190,56 +190,56 @@
           "symbol": "USO",
           "target_direction": "up",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.38229965057198223,
           "matched": false,
           "price_a": 136.020004,
-          "price_b": 136.020004,
+          "price_b": 135.5,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "DFEN",
           "target_direction": "down",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -1.6480669527897063,
           "matched": false,
           "price_a": 58.25,
-          "price_b": 58.25,
+          "price_b": 57.290001,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "GLD",
           "target_direction": "down",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
-          "matched": false,
+          "actual_change_pct": -1.0287609732356984,
+          "matched": true,
           "price_a": 332.440002,
-          "price_b": 332.440002,
+          "price_b": 329.019989,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "URA",
           "target_direction": "down",
           "target_min_pct": 3.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.9443145862687907,
           "matched": false,
           "price_a": 30.709999,
-          "price_b": 30.709999,
+          "price_b": 30.42,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "UUP",
           "target_direction": "up",
           "target_min_pct": 0.5,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": 0.3369305929919131,
           "matched": false,
           "price_a": 29.68,
-          "price_b": 29.68,
+          "price_b": 29.780001,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         }
       ]
     },
@@ -249,7 +249,7 @@
       "description": "IWM (small caps) > SPY, XLF + XLY нагоре, dollar надолу, gold надолу. Reflationar narrative.",
       "end_date": "2027-01-03",
       "window_days": 7,
-      "n_matched": 0,
+      "n_matched": 1,
       "n_total": 4,
       "triggered": false,
       "conditions": [
@@ -257,45 +257,45 @@
           "symbol": "IWM",
           "target_direction": "up",
           "target_min_pct": 1.5,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.320817688492836,
           "matched": false,
           "price_a": 268.070007,
-          "price_b": 268.070007,
+          "price_b": 267.209991,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "XLF",
           "target_direction": "up",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.21390018587880144,
           "matched": false,
           "price_a": 56.099998,
-          "price_b": 56.099998,
+          "price_b": 55.98,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "XLY",
           "target_direction": "up",
           "target_min_pct": 1.0,
-          "actual_change_pct": 0.0,
+          "actual_change_pct": -0.4201327548923106,
           "matched": false,
           "price_a": 119.010002,
-          "price_b": 119.010002,
+          "price_b": 118.510002,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         },
         {
           "symbol": "GLD",
           "target_direction": "down",
           "target_min_pct": 0.5,
-          "actual_change_pct": 0.0,
-          "matched": false,
+          "actual_change_pct": -1.0287609732356984,
+          "matched": true,
           "price_a": 332.440002,
-          "price_b": 332.440002,
+          "price_b": 329.019989,
           "date_a": "2026-12-24",
-          "date_b": "2026-12-24"
+          "date_b": "2026-12-28"
         }
       ]
     }
@@ -372,7 +372,7 @@
         -1.399,
         1.591,
         0.059,
-        0.097
+        0.025
       ],
       [
         0.035,
@@ -388,7 +388,7 @@
         -1.307,
         0.476,
         0.76,
-        -0.027
+        0.044
       ],
       [
         -0.644,
@@ -404,7 +404,7 @@
         0.294,
         -0.37,
         1.049,
-        -0.137
+        -0.291
       ],
       [
         -0.435,
@@ -420,7 +420,7 @@
         -0.336,
         1.581,
         0.607,
-        0.329
+        0.173
       ],
       [
         -1.323,
@@ -436,7 +436,7 @@
         -0.316,
         -0.067,
         0.232,
-        0.326
+        0.05
       ],
       [
         -1.505,
@@ -452,7 +452,7 @@
         -0.72,
         0.338,
         0.418,
-        0.472
+        0.23
       ],
       [
         -0.962,
@@ -468,7 +468,7 @@
         -0.442,
         -0.141,
         0.256,
-        0.122
+        -0.042
       ],
       [
         -1.528,
@@ -500,7 +500,7 @@
         1.214,
         -1.118,
         -0.244,
-        -0.065
+        -0.076
       ],
       [
         -0.095,
@@ -516,7 +516,7 @@
         1.298,
         -0.965,
         -0.038,
-        0.033
+        0.112
       ],
       [
         -2.78,
@@ -532,7 +532,7 @@
         -0.174,
         0.416,
         1.339,
-        0.291
+        0.084
       ],
       [
         -1.405,
@@ -548,7 +548,7 @@
         0.992,
         -0.842,
         -0.054,
-        0.011
+        -0.131
       ],
       [
         1.236,
@@ -564,7 +564,7 @@
         -0.066,
         1.271,
         -7.364,
-        -0.299
+        0.055
       ],
       [
         -0.697,
@@ -580,7 +580,7 @@
         -1.128,
         1.085,
         -0.825,
-        0.406
+        0.093
       ],
       [
         -0.482,
@@ -596,7 +596,7 @@
         -0.806,
         1.077,
         0.626,
-        0.078
+        0.011
       ],
       [
         0.112,
@@ -612,7 +612,7 @@
         -0.414,
         1.6,
         0.171,
-        0.126
+        0.057
       ],
       [
         0.208,
@@ -628,7 +628,7 @@
         -1.051,
         0.362,
         0.277,
-        0.103
+        0.004
       ],
       [
         -1.676,
@@ -644,7 +644,7 @@
         -0.916,
         0.127,
         0.783,
-        -0.075
+        -0.149
       ],
       [
         0.385,
@@ -660,7 +660,7 @@
         -0.462,
         1.835,
         0.054,
-        0.182
+        0.159
       ],
       [
         -1.598,
@@ -676,7 +676,7 @@
         -1.057,
         -0.828,
         0.516,
-        -0.18
+        -0.205
       ],
       [
         -1.781,
@@ -692,7 +692,7 @@
         -1.519,
         -0.889,
         -0.331,
-        -0.295
+        -0.153
       ],
       [
         0.989,
@@ -708,125 +708,125 @@
         -1.738,
         0.22,
         0.538,
-        -0.379
+        -0.445
       ]
     ]
   },
   "parallels_top3": [
     {
       "target_week": "2026-W53",
-      "match_week": "2022-W42",
-      "match_week_end": "2022-10-23",
-      "cosine_similarity": 0.6941,
+      "match_week": "2026-W01",
+      "match_week_end": "2026-01-04",
+      "cosine_similarity": 0.8366,
       "n_common_symbols": 10,
       "forward_returns_pct": {
         "GLD": {
-          "1m": 5.14,
-          "3m": 16.31,
-          "6m": 19.53
+          "1m": 14.06,
+          "3m": 7.82,
+          "6m": -5.06
         },
         "IWM": {
-          "1m": 6.95,
-          "3m": 7.15,
-          "6m": 2.81
+          "1m": 5.63,
+          "3m": 1.01,
+          "6m": 19.62
         },
         "SPY": {
-          "1m": 6.84,
-          "3m": 5.77,
-          "6m": 10.13
+          "1m": 0.93,
+          "3m": -4.0,
+          "6m": 9.02
         },
         "TLT": {
-          "1m": 8.92,
-          "3m": 13.99,
-          "6m": 12.05
+          "1m": -0.31,
+          "3m": -0.28,
+          "6m": -1.75
         },
         "USO": {
-          "1m": -0.84,
-          "3m": 1.39,
-          "6m": -3.34
+          "1m": 12.34,
+          "3m": 100.0,
+          "6m": 50.78
         },
         "XLE": {
-          "1m": 7.24,
-          "3m": 4.08,
-          "6m": -2.24
+          "1m": 13.19,
+          "3m": 29.79,
+          "6m": 16.58
         }
       }
     },
     {
       "target_week": "2026-W53",
-      "match_week": "2025-W30",
-      "match_week_end": "2025-07-27",
-      "cosine_similarity": 0.6896,
+      "match_week": "2026-W12",
+      "match_week_end": "2026-03-22",
+      "cosine_similarity": 0.8261,
       "n_common_symbols": 10,
       "forward_returns_pct": {
         "GLD": {
-          "1m": 1.52,
-          "3m": 22.81,
-          "6m": 48.99
+          "1m": 3.92,
+          "3m": -6.35,
+          "6m": -2.95
         },
         "IWM": {
-          "1m": 4.41,
-          "3m": 11.16,
-          "6m": 18.02
+          "1m": 13.33,
+          "3m": 22.03,
+          "6m": 17.29
         },
         "SPY": {
-          "1m": 1.27,
-          "3m": 6.3,
-          "6m": 8.18
+          "1m": 8.56,
+          "3m": 15.14,
+          "6m": 17.44
         },
         "TLT": {
-          "1m": 0.37,
-          "3m": 5.83,
-          "6m": 1.74
+          "1m": 0.86,
+          "3m": 1.07,
+          "6m": -5.34
         },
         "USO": {
-          "1m": -1.07,
-          "3m": -2.23,
-          "6m": -1.2
+          "1m": 5.62,
+          "3m": -5.4,
+          "6m": 26.67
         },
         "XLE": {
-          "1m": 1.3,
-          "3m": 1.11,
-          "6m": 12.95
+          "1m": -5.8,
+          "3m": -9.34,
+          "6m": 8.43
         }
       }
     },
     {
       "target_week": "2026-W53",
-      "match_week": "2022-W32",
-      "match_week_end": "2022-08-14",
-      "cosine_similarity": 0.6788,
+      "match_week": "2022-W33",
+      "match_week_end": "2022-08-21",
+      "cosine_similarity": 0.8007,
       "n_common_symbols": 10,
       "forward_returns_pct": {
         "GLD": {
-          "1m": -5.56,
-          "3m": -1.97,
-          "6m": 3.27
+          "1m": -4.7,
+          "3m": 0.04,
+          "6m": 5.25
         },
         "IWM": {
-          "1m": -9.04,
-          "3m": -6.72,
-          "6m": -5.02
+          "1m": -8.52,
+          "3m": -5.62,
+          "6m": -0.78
         },
         "SPY": {
-          "1m": -7.96,
-          "3m": -6.69,
-          "6m": -4.46
+          "1m": -9.01,
+          "3m": -6.19,
+          "6m": -3.52
         },
         "TLT": {
-          "1m": -6.82,
-          "3m": -15.28,
-          "6m": -10.52
+          "1m": -6.01,
+          "3m": -11.85,
+          "6m": -9.43
         },
         "USO": {
-          "1m": -3.96,
-          "3m": -0.8,
-          "6m": -6.82
+          "1m": -6.54,
+          "3m": -6.79,
+          "6m": -9.51
         },
         "XLE": {
-          "1m": 1.96,
-          "3m": 18.68,
-          "6m": 14.96
+          "1m": -2.97,
+          "3m": 15.32,
+          "6m": 6.33
         }
       }
     }
@@ -1059,10 +1059,10 @@
         "lens": "credit",
         "peer_group": "rates",
         "occurrences": 9,
-        "mean_abs_z": 2.526,
+        "mean_abs_z": 2.525,
         "max_abs_z": 2.527,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-01T00:00:00",
+        "last_date": "2026-12-28T00:00:00",
         "new_extreme": true
       },
       {
@@ -1073,8 +1073,8 @@
         "occurrences": 9,
         "mean_abs_z": 2.225,
         "max_abs_z": 2.225,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-01T00:00:00",
+        "last_date": "2026-12-28T00:00:00",
         "new_extreme": true
       },
       {
@@ -1085,8 +1085,8 @@
         "occurrences": 9,
         "mean_abs_z": 2.154,
         "max_abs_z": 2.154,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-01T00:00:00",
+        "last_date": "2026-12-28T00:00:00",
         "new_extreme": false
       },
       {
@@ -1095,10 +1095,10 @@
         "lens": "property",
         "peer_group": "investment",
         "occurrences": 9,
-        "mean_abs_z": 2.072,
+        "mean_abs_z": 2.073,
         "max_abs_z": 2.077,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-01T00:00:00",
+        "last_date": "2026-12-28T00:00:00",
         "new_extreme": true
       },
       {
