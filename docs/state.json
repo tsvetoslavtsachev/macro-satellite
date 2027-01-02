@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T12:09:50+00:00",
+  "generated_at": "2027-01-02T06:26:52+00:00",
   "week": {
     "label": "2026-W53",
     "start": "2026-12-28",
@@ -8,30 +8,30 @@
   },
   "regimes": {
     "vrm": {
-      "as_of": "2026-12-25",
+      "as_of": "2027-01-01",
       "regime": "REFLATION",
-      "ks_status": "active",
-      "alignment_score": 3.0,
+      "ks_status": "inactive",
+      "alignment_score": 2.0,
       "gms_score": 0.0,
       "gms_max": 8,
       "gms_tier": "LOW"
     },
     "us_macro": {
-      "as_of": "2026-12-26T00:00:00",
+      "as_of": "2027-01-02T00:00:00",
       "regime_key": "transition",
       "regime_label_bg": "Преходно / смесено",
       "primary_driver": "none",
       "lens_scores": {
-        "labor": 46.0,
+        "labor": 45.6,
         "growth": 43.3,
-        "inflation": 41.2,
-        "liquidity": 36.4,
-        "external": 18.0
+        "inflation": 41.0,
+        "liquidity": 40.0,
+        "external": 20.1
       },
       "cross_lens_divergences_count": 6
     },
     "eu_macro": {
-      "as_of": "2026-12-26T00:00:00",
+      "as_of": "2027-01-02T00:00:00",
       "regime_key": "disinflation_cooling",
       "regime_label_bg": "Дезинфлация и охлаждане",
       "primary_driver": "stagflation_test",
@@ -39,29 +39,29 @@
         "labor": 36.2,
         "growth": 42.8,
         "inflation": 42.7,
-        "credit": 40.0,
+        "credit": 40.3,
         "external": 51.3
       },
       "cross_lens_divergences_count": 7
     },
     "cn_macro": {
-      "as_of": "2026-12-28T00:00:00",
+      "as_of": "2027-01-02T00:00:00",
       "regime_key": "deteriorating",
       "regime_label_bg": "ВЛОШАВАЩ СЕ",
       "primary_driver": null,
       "lens_scores": {
-        "growth": 32.0,
+        "growth": 33.3,
         "inflation": 47.0,
         "labor": 56.3,
         "credit": 43.5,
         "property": 22.9
       },
       "cross_lens_divergences_count": 3,
-      "composite_score": 40.3
+      "composite_score": 40.6
     }
   },
   "data_health": {
-    "checked_at": "2027-01-01",
+    "checked_at": "2027-01-02",
     "n_live": 13,
     "n_stale": 0,
     "n_missing": 0,
@@ -70,105 +70,105 @@
       "etf_prices": {
         "table": "etf_prices",
         "as_of": "2026-12-31",
-        "days_stale": 1,
+        "days_stale": 2,
         "stale_tolerable_days": 3,
         "rows": 66472,
         "status": "live"
       },
       "sp500_rotation": {
         "table": "rotation_us",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "days_stale": 2,
         "stale_tolerable_days": 3,
-        "rows": 67799,
+        "rows": 68302,
         "status": "live"
       },
       "stoxx600_rotation": {
         "table": "rotation_eu",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "days_stale": 2,
         "stale_tolerable_days": 14,
-        "rows": 80402,
+        "rows": 80995,
         "status": "live"
       },
       "cot_monitor": {
         "table": "cot_positioning",
-        "as_of": "2026-12-21",
-        "days_stale": 11,
+        "as_of": "2026-12-28",
+        "days_stale": 5,
         "stale_tolerable_days": 17,
-        "rows": 1216,
+        "rows": 1254,
         "status": "live"
       },
       "vrm": {
         "table": "vrm",
-        "as_of": "2026-12-25",
-        "days_stale": 7,
+        "as_of": "2027-01-01",
+        "days_stale": 1,
         "stale_tolerable_days": 10,
-        "rows": 27,
+        "rows": 28,
         "status": "live"
       },
       "sp500_momentum": {
         "table": "sp500_momentum",
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 116482,
+        "rows": 116985,
         "status": "live"
       },
       "stoxx600_momentum": {
         "table": "stoxx600_momentum",
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "days_stale": 0,
         "stale_tolerable_days": 3,
-        "rows": 144021,
+        "rows": 144621,
         "status": "live"
       },
       "stock_selection": {
         "table": "stock_selection",
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 120720,
+        "rows": 121223,
         "status": "live"
       },
       "us_macro_state": {
         "table": "us_macro_state",
-        "as_of": "2026-12-26",
-        "days_stale": 6,
+        "as_of": "2027-01-02",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 41,
+        "rows": 42,
         "status": "live"
       },
       "eu_macro_state": {
         "table": "eu_macro_state",
-        "as_of": "2026-12-26",
-        "days_stale": 6,
+        "as_of": "2027-01-02",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 39,
+        "rows": 40,
         "status": "live"
       },
       "cn_macro_state": {
         "table": "cn_macro_state",
-        "as_of": "2026-12-28",
-        "days_stale": 4,
+        "as_of": "2027-01-02",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 55,
+        "rows": 56,
         "status": "live"
       },
       "jp_macro_state": {
         "table": "jp_macro_state",
-        "as_of": "2026-12-28",
-        "days_stale": 4,
+        "as_of": "2027-01-02",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 41,
+        "rows": 42,
         "status": "live"
       },
       "bg_macro_state": {
         "table": "bg_macro_state",
-        "as_of": "2026-12-28",
-        "days_stale": 4,
+        "as_of": "2027-01-02",
+        "days_stale": 0,
         "stale_tolerable_days": 7,
-        "rows": 33,
+        "rows": 34,
         "status": "live"
       }
     }
@@ -905,10 +905,10 @@
         "lens": "external",
         "peer_group": "external_trade",
         "occurrences": 6,
-        "mean_abs_z": 2.719,
+        "mean_abs_z": 2.837,
         "max_abs_z": 2.954,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -917,10 +917,10 @@
         "lens": "inflation",
         "peer_group": "headline_measures",
         "occurrences": 6,
-        "mean_abs_z": 2.364,
+        "mean_abs_z": 2.276,
         "max_abs_z": 2.541,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -929,10 +929,10 @@
         "lens": "labor",
         "peer_group": "labor_share",
         "occurrences": 6,
-        "mean_abs_z": 2.193,
+        "mean_abs_z": 2.221,
         "max_abs_z": 2.249,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -940,48 +940,36 @@
         "label_bg": "S&P Global US Composite PMI",
         "lens": "growth",
         "peer_group": "diffusion_indices",
-        "occurrences": 4,
+        "occurrences": 3,
         "mean_abs_z": 2.602,
         "max_abs_z": 2.602,
-        "first_date": "2026-11-28T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
         "last_date": "2026-12-12T00:00:00",
         "new_extreme": true
+      },
+      {
+        "code": "COMPUTSA",
+        "label_bg": "Завършени жилища (SAAR)",
+        "lens": "growth",
+        "peer_group": "housing_supply",
+        "occurrences": 3,
+        "mean_abs_z": 2.468,
+        "max_abs_z": 2.468,
+        "first_date": "2026-12-19T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
+        "new_extreme": false
       },
       {
         "code": "HY_OAS",
         "label_bg": "High Yield спред (HY OAS)",
         "lens": "liquidity",
         "peer_group": "credit_spreads",
-        "occurrences": 4,
-        "mean_abs_z": 2.256,
-        "max_abs_z": 2.409,
-        "first_date": "2026-11-28T00:00:00",
+        "occurrences": 3,
+        "mean_abs_z": 2.205,
+        "max_abs_z": 2.377,
+        "first_date": "2026-12-11T00:00:00",
         "last_date": "2026-12-19T00:00:00",
         "new_extreme": false
-      },
-      {
-        "code": "US_PMI_SVCS",
-        "label_bg": "S&P Global US Services PMI",
-        "lens": "growth",
-        "peer_group": "diffusion_indices",
-        "occurrences": 4,
-        "mean_abs_z": 2.094,
-        "max_abs_z": 2.094,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-12T00:00:00",
-        "new_extreme": true
-      },
-      {
-        "code": "US_PMI_MFG",
-        "label_bg": "S&P Global US Manufacturing PMI",
-        "lens": "growth",
-        "peer_group": "diffusion_indices",
-        "occurrences": 4,
-        "mean_abs_z": 2.068,
-        "max_abs_z": 2.068,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-12T00:00:00",
-        "new_extreme": true
       },
       {
         "code": "ICSA",
@@ -996,16 +984,28 @@
         "new_extreme": true
       },
       {
-        "code": "COMPUTSA",
-        "label_bg": "Завършени жилища (SAAR)",
+        "code": "US_PMI_SVCS",
+        "label_bg": "S&P Global US Services PMI",
         "lens": "growth",
-        "peer_group": "housing_supply",
-        "occurrences": 2,
-        "mean_abs_z": 2.468,
-        "max_abs_z": 2.468,
-        "first_date": "2026-12-19T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
-        "new_extreme": false
+        "peer_group": "diffusion_indices",
+        "occurrences": 3,
+        "mean_abs_z": 2.094,
+        "max_abs_z": 2.094,
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2026-12-12T00:00:00",
+        "new_extreme": true
+      },
+      {
+        "code": "US_PMI_MFG",
+        "label_bg": "S&P Global US Manufacturing PMI",
+        "lens": "growth",
+        "peer_group": "diffusion_indices",
+        "occurrences": 3,
+        "mean_abs_z": 2.068,
+        "max_abs_z": 2.068,
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2026-12-12T00:00:00",
+        "new_extreme": true
       }
     ],
     "eu": [
@@ -1015,10 +1015,10 @@
         "lens": "credit",
         "peer_group": "sovereign_spreads",
         "occurrences": 5,
-        "mean_abs_z": 5.204,
+        "mean_abs_z": 5.215,
         "max_abs_z": 5.225,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1027,10 +1027,10 @@
         "lens": "credit",
         "peer_group": "sovereign_yields",
         "occurrences": 5,
-        "mean_abs_z": 4.966,
-        "max_abs_z": 5.211,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "mean_abs_z": 4.843,
+        "max_abs_z": 4.905,
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -1039,10 +1039,10 @@
         "lens": "external",
         "peer_group": "external_balance",
         "occurrences": 5,
-        "mean_abs_z": 2.707,
+        "mean_abs_z": 2.899,
         "max_abs_z": 3.284,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -1051,10 +1051,10 @@
         "lens": "credit",
         "peer_group": "sovereign_yields",
         "occurrences": 5,
-        "mean_abs_z": 2.631,
+        "mean_abs_z": 2.609,
         "max_abs_z": 2.698,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1065,8 +1065,8 @@
         "occurrences": 5,
         "mean_abs_z": 2.145,
         "max_abs_z": 2.145,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -1075,10 +1075,10 @@
         "lens": "labor",
         "peer_group": "employment",
         "occurrences": 5,
-        "mean_abs_z": 2.096,
+        "mean_abs_z": 2.08,
         "max_abs_z": 2.144,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1089,8 +1089,8 @@
         "occurrences": 5,
         "mean_abs_z": 2.023,
         "max_abs_z": 2.023,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1098,23 +1098,11 @@
         "label_bg": "Импортни цени — енергия (индекс 2021=100)",
         "lens": "external",
         "peer_group": "input_costs",
-        "occurrences": 4,
+        "occurrences": 5,
         "mean_abs_z": 2.001,
         "max_abs_z": 2.001,
         "first_date": "2026-12-05T00:00:00",
-        "last_date": "2026-12-26T00:00:00",
-        "new_extreme": false
-      },
-      {
-        "code": "DE_10Y",
-        "label_bg": "Germany 10Y Bund yield (Maastricht measure)",
-        "lens": "credit",
-        "peer_group": "sovereign_yields",
-        "occurrences": 2,
-        "mean_abs_z": 2.056,
-        "max_abs_z": 2.056,
-        "first_date": "2026-11-28T00:00:00",
-        "last_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       }
     ],
@@ -1125,10 +1113,10 @@
         "lens": "credit",
         "peer_group": "rates",
         "occurrences": 9,
-        "mean_abs_z": 2.525,
+        "mean_abs_z": 2.524,
         "max_abs_z": 2.527,
-        "first_date": "2026-12-01T00:00:00",
-        "last_date": "2026-12-28T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1139,8 +1127,8 @@
         "occurrences": 9,
         "mean_abs_z": 2.225,
         "max_abs_z": 2.225,
-        "first_date": "2026-12-01T00:00:00",
-        "last_date": "2026-12-28T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {
@@ -1151,8 +1139,8 @@
         "occurrences": 9,
         "mean_abs_z": 2.154,
         "max_abs_z": 2.154,
-        "first_date": "2026-12-01T00:00:00",
-        "last_date": "2026-12-28T00:00:00",
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": false
       },
       {
@@ -1161,10 +1149,10 @@
         "lens": "property",
         "peer_group": "investment",
         "occurrences": 9,
-        "mean_abs_z": 2.073,
-        "max_abs_z": 2.077,
-        "first_date": "2026-12-01T00:00:00",
-        "last_date": "2026-12-28T00:00:00",
+        "mean_abs_z": 2.102,
+        "max_abs_z": 2.334,
+        "first_date": "2026-12-05T00:00:00",
+        "last_date": "2027-01-02T00:00:00",
         "new_extreme": true
       },
       {

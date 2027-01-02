@@ -129,8 +129,86 @@
     "date_a": "2026-12-30",
     "date_b": "2026-12-31",
     "events": {
-      "_warning": [
-        "empty snapshot: a=503, b=0"
+      "entered_stable_winner_1m": [
+        "AEP",
+        "APA",
+        "BEN",
+        "BG",
+        "FIX",
+        "IBKR",
+        "INTC",
+        "IVZ",
+        "JBHT",
+        "TRGP",
+        "VRT"
+      ],
+      "exited_stable_winner_1m": [
+        "CB",
+        "DAL",
+        "NDSN",
+        "PSX"
+      ],
+      "entered_stable_winner_3m": [
+        "NUE",
+        "TGT"
+      ],
+      "exited_stable_winner_3m": [],
+      "entered_quality_dip_1m": [
+        "CB",
+        "DAL",
+        "NDSN",
+        "PSX"
+      ],
+      "exited_quality_dip_1m": [
+        "AEP",
+        "APA",
+        "BEN",
+        "BG",
+        "FIX",
+        "IBKR",
+        "INTC",
+        "IVZ",
+        "JBHT",
+        "PLD",
+        "TRGP",
+        "VRT"
+      ],
+      "entered_quality_dip_3m": [],
+      "exited_quality_dip_3m": [
+        "NUE",
+        "PLD",
+        "TGT"
+      ],
+      "entered_faded_bounce_1m": [
+        "BSX",
+        "COIN",
+        "CRH",
+        "HOOD",
+        "HRL",
+        "KMB",
+        "MLM",
+        "SYK"
+      ],
+      "exited_faded_bounce_1m": [
+        "AJG",
+        "CHTR",
+        "CPRT",
+        "CSGP",
+        "GIS",
+        "LDOS",
+        "NVR",
+        "PAYX",
+        "VLTO"
+      ],
+      "entered_faded_bounce_3m": [
+        "TDG"
+      ],
+      "exited_faded_bounce_3m": [
+        "APTV",
+        "BX",
+        "CPRT",
+        "TMUS",
+        "VLTO"
       ]
     }
   },
@@ -139,8 +217,76 @@
     "date_a": "2026-12-30",
     "date_b": "2026-12-31",
     "events": {
-      "_warning": [
-        "empty snapshot: a=593, b=0"
+      "entered_stable_winner_1m": [
+        "A5G.IR",
+        "DPLM.L",
+        "ELE.MC",
+        "UNI.MI"
+      ],
+      "exited_stable_winner_1m": [
+        "AALB.AS",
+        "BBVA.MC",
+        "BGEO.L",
+        "DANSKE.CO",
+        "ENGI.PA",
+        "IHG.L",
+        "REP.MC",
+        "SAN.MC"
+      ],
+      "entered_stable_winner_3m": [
+        "LPP.WA"
+      ],
+      "exited_stable_winner_3m": [],
+      "entered_quality_dip_1m": [
+        "AALB.AS",
+        "BBVA.MC",
+        "BGEO.L",
+        "DANSKE.CO",
+        "IHG.L",
+        "INPST.AS",
+        "REP.MC",
+        "SAN.MC"
+      ],
+      "exited_quality_dip_1m": [
+        "A5G.IR",
+        "DPLM.L",
+        "ELE.MC",
+        "UNI.MI"
+      ],
+      "entered_quality_dip_3m": [
+        "INPST.AS"
+      ],
+      "exited_quality_dip_3m": [
+        "ENGI.PA",
+        "LPP.WA"
+      ],
+      "entered_faded_bounce_1m": [
+        "COLO-B.CO",
+        "G24.DE",
+        "PRU.L",
+        "SN.L",
+        "STLAM.MI"
+      ],
+      "exited_faded_bounce_1m": [
+        "BKW.SW",
+        "BPT.L",
+        "BTRW.L",
+        "FDJU.PA",
+        "ICG.L",
+        "NEXI.MI",
+        "PGHN.SW",
+        "SOF.BR",
+        "WTB.L"
+      ],
+      "entered_faded_bounce_3m": [
+        "LIGHT.AS",
+        "SN.L",
+        "SQN.SW"
+      ],
+      "exited_faded_bounce_3m": [
+        "EVD.DE",
+        "FDJU.PA",
+        "VEND.OL"
       ]
     }
   },
@@ -161,5 +307,5 @@
     "gms_delta": null,
     "found_both": false
   },
-  "generated_at": "2027-01-01T12:09:49.036213+00:00"
+  "generated_at": "2027-01-02T06:26:51.797750+00:00"
 }
